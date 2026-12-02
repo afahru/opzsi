@@ -1,0 +1,49 @@
+file: bundle/final/index.html
+ID keys: 91, EN keys: 91, distinct data-i18n used in HTML: 91
+Missing in EN (in ID): []
+Missing in ID (in EN): []
+Used in HTML, missing in ID: []
+Used in HTML, missing in EN: []
+Orphan dict keys (not used in HTML): []
+em dash count: 0
+en dash count: 0
+OPZSI (case-sens) outside hrefs: 0
+opzsi lowercase in visible text (non-url): []
+<img/svg/picture/video/canvas/url( : {"img":0,"svg":0,"picture":0,"cssurl":13}
+Text nodes without data-i18n (candidate hardcoded):
+  strong: Optima Zetta Inovasi
+  a: FAQ
+  button: ID
+  button: EN
+  p: OPTIMA ZETTA INOVASI ·
+  strong: 13
+  strong: MCP 2014
+  strong: 2007 → 2019 / Online
+  strong: pos.opzsi.com
+  span: /01
+  span: /02
+  span: /03
+  span: /04
+  span: 01
+  span: 02
+  span: 03
+  span: 04
+  h3: Optima Zetta Inovasi POS
+  dd: Firebase Firestore · Firebase Hosting
+  a: pos.opzsi.com ↗
+  a: github.com/afahru/opzsi ↗
+  h2: Muhamad Fahrurrozi
+  a: linkedin.com/in/afahru ↗
+  a: github.com/afahru ↗
+  p: FAQ
+  a: LinkedIn ↗
+  strong: Optima Zetta Inovasi
+  button: ID
+  button: EN
+  a: LinkedIn: Optima Zetta Inovasi ↗
+  a: GitHub: Optima Zetta Inovasi ↗
+  a: pos.opzsi.com ↗
+  span: © 2026 Optima Zetta Inovasi.
+English discovery/pilot batch words in ID copy: []
+EN spelling candidates (review): ["cap7: Modernization","notdo_d: license,specialist","a3: license,specialist"]
+Indonesian words in EN copy: []

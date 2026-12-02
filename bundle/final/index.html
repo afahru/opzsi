@@ -6,10 +6,21 @@
 <meta name="color-scheme" content="dark"/>
 <link rel="icon" href="data:,"/>
 <title>Optima Zetta Inovasi | SharePoint & Microsoft 365</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
+/* self-hosted fonts, no third-party request */
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/inter-400.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/inter-500.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/inter-600.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/inter-700.woff2") format("woff2")}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/manrope-400.woff2") format("woff2")}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/manrope-500.woff2") format("woff2")}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/manrope-600.woff2") format("woff2")}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/manrope-700.woff2") format("woff2")}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:800;font-display:swap;src:url("assets/fonts/manrope-800.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/jetbrains-mono-400.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/jetbrains-mono-500.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/jetbrains-mono-600.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/jetbrains-mono-700.woff2") format("woff2")}
 :root{
   --bg:#050505; --surface:#131313; --surface-2:#1A1A1A; --line:#262626; --line-soft:#1C1C1C;
   --ink:#F2F2F2; --ink-2:#C9C9C9; --muted:#8F8F8F; --accent:#6D8CFF; --accent-dark:#060A18;
@@ -107,7 +118,6 @@ section{padding:80px 0;border-bottom:1px solid var(--line)}
 .spec dd a{display:flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600;margin-top:-10px}
 .spec dd a:hover{text-decoration:underline;text-underline-offset:4px}
 .spec dd .proof-note{display:block}
-.case-foot{padding:14px 30px 26px;font-size:13.5px;color:var(--muted)}
 /* founder */
 .founder{max-width:780px}
 .founder h2{font-size:clamp(24px,3vw,32px);margin:0 0 6px;letter-spacing:-.02em;line-height:1.2}
@@ -160,8 +170,7 @@ footer{padding:44px 0 36px}
   .lang-switch button{padding:10px 14px;min-width:52px;min-height:44px}
   .steps{grid-template-columns:1fr}
   .spec div{grid-template-columns:1fr;gap:2px}
-  .case-head,.case-sub,.case-foot{padding-left:20px;padding-right:20px}
-  .spec{padding-left:20px;padding-right:20px}
+  .case-head,.case-sub,  .spec{padding-left:20px;padding-right:20px}
 }
 </style>
 </head>
@@ -199,7 +208,7 @@ footer{padding:44px 0 36px}
     <div class="hero-cta">
       <a href="#kontak" class="btn btn-accent" data-i18n="hero_cta">Diskusi 30 Menit</a>
       <a href="#studi-kasus" class="hero-link" data-i18n="hero_cta2">Lihat Bukti Kerja</a>
-      <span class="hero-note" data-i18n="hero_note">Tanpa komitmen. Kalau kami bukan orang yang tepat, kami bilang terus terang.</span>
+      <span class="hero-note" data-i18n="hero_note">Tanpa komitmen. Kalau kami bukan pihak yang tepat, kami akan bilang terus terang.</span>
     </div>
     <div class="caps">
       <p class="caps-label" data-i18n="caps_label">Kapabilitas</p>
@@ -217,10 +226,10 @@ footer{padding:44px 0 36px}
 
   <!-- CREDENTIALS -->
   <div class="creds"><div class="wrap">
-    <div class="cred-cell"><strong>13 <span data-i18n="cred1u">tahun</span></strong><span data-i18n="cred1">Pengalaman SharePoint di perbankan, telekomunikasi, manufaktur, pemerintahan, dan konsultan</span></div>
+    <div class="cred-cell"><strong>13 <span data-i18n="cred1u">tahun</span></strong><span data-i18n="cred1">Pengalaman SharePoint di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan</span></div>
     <div class="cred-cell"><strong>MCP 2014</strong><span data-i18n="cred2">Microsoft Certified Professional: Muhamad Fahrurrozi, pendiri dan konsultan utama</span></div>
-    <div class="cred-cell"><strong>2007 → 2019 / Online</strong><span data-i18n="cred3">Migrasi SharePoint lintas versi dan tenant, pakai ShareGate & SPMT</span></div>
-    <div class="cred-cell"><a href="https://pos.opzsi.com" target="_blank" rel="noopener"><strong>pos.opzsi.com</strong></a><span data-i18n="cred4">Produk kami sendiri, live dan dipakai dalam produksi. Lihat studi kasus di bawah.</span></div>
+    <div class="cred-cell"><strong>2007 → 2019 / Online</strong><span data-i18n="cred3">Migrasi dari SharePoint 2007, 2010, dan 2013 ke Server 2019 atau SharePoint Online, dengan ShareGate dan SPMT</span></div>
+    <div class="cred-cell"><a href="https://pos.opzsi.com" target="_blank" rel="noopener"><strong>pos.opzsi.com</strong></a><span data-i18n="cred4">Produk kami sendiri, sudah live. Lihat studi kasus di bawah.</span></div>
   </div></div>
 
   <!-- SERVICES -->
@@ -228,37 +237,37 @@ footer{padding:44px 0 36px}
     <div class="sec-head">
       <p class="sec-label" data-i18n="svc_label">Layanan</p>
       <h2 data-i18n="svc_title">Migrasi, intranet, Power Platform, dan administrasi SharePoint Server.</h2>
-      <p data-i18n="svc_desc">Setiap layanan ditulis dengan lingkungan awal, lingkup, dan stack-nya, supaya Anda tahu persis apa yang dibeli sebelum bicara harga.</p>
+      <p data-i18n="svc_desc">Setiap layanan ditulis dengan lingkup dan stack-nya, supaya Anda tahu apa yang dibeli sebelum bicara harga.</p>
     </div>
     <div class="svc-grid">
       <article class="svc">
         <span class="num">/01</span>
-        <h3 data-i18n="s1t">Migrasi SharePoint & Microsoft 365</h3>
-        <p data-i18n="s1d">Pindahan dari Share Drive dan SharePoint 2007/2010/2013 ke SharePoint Server 2019 atau SharePoint Online. Termasuk pemetaan struktur, validasi permission, metadata, dan konsistensi dokumen setelah migrasi, bukan sekadar menyalin file.</p>
+        <h3 data-i18n="s1t">Migrasi SharePoint dan Microsoft 365</h3>
+        <p data-i18n="s1d">Pindah dari Share Drive dan SharePoint 2007, 2010, atau 2013 ke SharePoint Server 2019 atau SharePoint Online. Mencakup pemetaan struktur serta pengecekan hak akses, metadata, dan konsistensi dokumen setelah migrasi. Bukan sekadar menyalin file.</p>
         <div class="stack"><b data-i18n="stack_label">Stack</b>ShareGate · SPMT · PnP PowerShell · Microsoft Graph</div>
       </article>
       <article class="svc">
         <span class="num">/02</span>
-        <h3 data-i18n="s2t">Intranet & Digital Workplace</h3>
-        <p data-i18n="s2d">Intranet dan portal departemen di SharePoint Online dengan struktur yang jelas dan mudah dicari. Termasuk governance, struktur izin, dan kesiapan Copilot: konten dan permission dirapikan dulu sebelum AI-nya dinyalakan.</p>
+        <h3 data-i18n="s2t">Intranet dan Digital Workplace</h3>
+        <p data-i18n="s2d">Intranet dan portal departemen di SharePoint Online, dengan struktur yang jelas dan mudah dicari. Mencakup tata kelola, struktur izin, dan kesiapan Copilot: konten dan hak akses dirapikan dulu sebelum fitur AI dinyalakan.</p>
         <div class="stack"><b data-i18n="stack_label">Stack</b>SharePoint Online · SPFx · pnpjs · Entra ID · Microsoft Teams</div>
       </article>
       <article class="svc">
         <span class="num">/03</span>
-        <h3 data-i18n="s3t">Power Platform & Otomasi Proses</h3>
-        <p data-i18n="s3d">Persetujuan dan proses manual yang berulang diubah jadi aplikasi dan alur kerja: Power Apps untuk input, Power Automate untuk alurnya, Power BI untuk laporannya. Termasuk manajemen dokumen dan integrasi antar sistem internal.</p>
+        <h3 data-i18n="s3t">Power Platform dan Otomasi Proses</h3>
+        <p data-i18n="s3d">Persetujuan dan proses manual yang berulang dijadikan aplikasi dan alur kerja: Power Apps untuk input, Power Automate untuk alurnya, Power BI untuk laporannya. Mencakup manajemen dokumen dan integrasi antarsistem internal.</p>
         <div class="stack"><b data-i18n="stack_label">Stack</b>Power Apps · Power Automate · Power BI · Dataverse</div>
       </article>
       <article class="svc">
         <span class="num">/04</span>
         <h3 data-i18n="s4t">Administrasi SharePoint Server</h3>
-        <p data-i18n="s4d">Operasional farm SharePoint Server yang masih harus tetap jalan: monitoring, troubleshooting, patch validation, dokumentasi operasional, dan incident resolution. Berpengalaman langsung di farm three-tier SharePoint Server 2013.</p>
+        <p data-i18n="s4d">Menjaga farm SharePoint Server yang masih harus tetap jalan: pemantauan, penelusuran masalah, validasi patch, dokumentasi operasional, dan penanganan insiden. Pengalaman langsung di farm SharePoint Server 2013 tiga lapis.</p>
         <div class="stack"><b data-i18n="stack_label">Stack</b>SharePoint Server 2013/2019 · SSRS · PnP PowerShell</div>
       </article>
     </div>
     <div class="notdo">
       <h3 data-i18n="notdo_t">Yang tidak kami kerjakan</h3>
-      <p data-i18n="notdo_d">Audit keamanan tenant secara penuh dan manajemen lisensi Microsoft 365 bukan layanan kami. Kalau itu yang Anda butuhkan, kami arahkan ke partner yang memang spesialis di sana, tanpa dipaksakan masuk ke ruang lingkup kami.</p>
+      <p data-i18n="notdo_d">Audit keamanan tenant secara penuh dan manajemen lisensi Microsoft 365 bukan layanan kami. Kalau Anda butuh itu, kami arahkan ke partner spesialis.</p>
     </div>
   </div></section>
 
@@ -271,9 +280,9 @@ footer{padding:44px 0 36px}
     </div>
     <div class="steps">
       <div class="step"><span class="num">01</span><h3 data-i18n="p1t">Diskusi awal</h3><p data-i18n="p1d">30 menit, tanpa komitmen. Ceritakan kondisi SharePoint Anda sekarang: versi, masalahnya, dan targetnya.</p></div>
-      <div class="step"><span class="num">02</span><h3 data-i18n="p2t">Pemetaan & ruang lingkup tetap</h3><p data-i18n="p2d">Kami petakan lingkungan awal, volume data, dan risikonya. Hasilnya ruang lingkup tertulis dengan harga tetap.</p></div>
-      <div class="step"><span class="num">03</span><h3 data-i18n="p3t">Bukti konsep / implementasi</h3><p data-i18n="p3d">Migrasi dimulai dari batch uji coba kecil yang divalidasi. Aplikasi dimulai dari versi kerja yang bisa dicoba tim Anda, bukan slide.</p></div>
-      <div class="step"><span class="num">04</span><h3 data-i18n="p4t">Training & serah terima</h3><p data-i18n="p4d">Dokumentasi operasional, training admin, dan serah terima penuh. Sistemnya milik Anda, tidak terkunci di kami.</p></div>
+      <div class="step"><span class="num">02</span><h3 data-i18n="p2t">Pemetaan dan ruang lingkup tetap</h3><p data-i18n="p2d">Kami petakan lingkungan awal, volume data, dan risikonya. Hasilnya ruang lingkup tertulis dengan harga tetap.</p></div>
+      <div class="step"><span class="num">03</span><h3 data-i18n="p3t">Bukti konsep atau implementasi</h3><p data-i18n="p3d">Migrasi dimulai dari batch uji coba kecil yang divalidasi. Aplikasi dimulai dari versi kerja yang bisa dicoba tim Anda, bukan slide.</p></div>
+      <div class="step"><span class="num">04</span><h3 data-i18n="p4t">Training dan serah terima</h3><p data-i18n="p4d">Dokumentasi operasional, training admin, dan serah terima penuh. Sistemnya milik Anda dan tidak terkunci pada kami.</p></div>
     </div>
   </div></section>
 
@@ -282,22 +291,20 @@ footer{padding:44px 0 36px}
     <div class="sec-head">
       <p class="sec-label" data-i18n="case_label">Studi Kasus</p>
       <h2 data-i18n="case_title">Satu produk yang live dan bisa Anda cek sendiri.</h2>
-      <p data-i18n="case_desc">Hanya ada satu studi kasus di halaman ini: produk kami sendiri yang live. Buktinya ada dua dan keduanya bisa Anda periksa langsung, produknya sendiri dan repo publiknya. Tidak ada angka yang boleh dibuka untuk studi kasus ini, jadi tidak ada angka yang kami tulis.</p>
+      <p data-i18n="case_desc">Hanya ada satu studi kasus di halaman ini: produk kami sendiri. Ada dua bukti yang bisa Anda periksa langsung, yaitu produknya dan repo publiknya. Angka untuk kasus ini tidak dibuka, jadi tidak kami tulis.</p>
     </div>
 
     <article class="case">
       <div class="case-head"><h3>Optima Zetta Inovasi POS</h3></div>
-      <p class="case-sub" data-i18n="case1_sub">Aplikasi kasir cloud yang kami rancang, bangun, dan operasikan sendiri, bukti cara kami bekerja, bukan portofolio pinjaman.</p>
+      <p class="case-sub" data-i18n="case1_sub">Aplikasi kasir cloud yang kami rancang, bangun, dan jalankan sendiri.</p>
       <dl class="spec">
-        <div><dt data-i18n="cs_goal">Tujuan</dt><dd data-i18n="case1_goal">Kasir untuk retail & F&B yang jalan tanpa server lokal, bisa dibuka dari perangkat apa saja.</dd></div>
-        <div><dt data-i18n="cs_users">Pengguna</dt><dd data-i18n="case1_users">Usaha retail & F&B, produk sendiri, berjalan di produksi.</dd></div>
-        <div><dt data-i18n="cs_scope">Lingkup</dt><dd data-i18n="case1_scope">Keranjang belanja, stok per cabang, pembayaran tunai / QRIS / GoPay / OVO / kartu, void transaksi, laporan penjualan, backup harian.</dd></div>
+        <div><dt data-i18n="cs_goal">Tujuan</dt><dd data-i18n="case1_goal">Kasir untuk retail dan F&amp;B yang berjalan tanpa server lokal dan dibuka lewat browser.</dd></div>
+        <div><dt data-i18n="cs_users">Pengguna</dt><dd data-i18n="case1_users">Ditujukan untuk usaha retail dan F&amp;B. Angka pengguna tidak dibuka.</dd></div>
+        <div><dt data-i18n="cs_scope">Lingkup</dt><dd data-i18n="case1_scope">Keranjang belanja, stok per cabang, pembayaran tunai, QRIS, GoPay, OVO, dan kartu, void transaksi, laporan penjualan, backup harian.</dd></div>
         <div><dt data-i18n="stack_label">Stack</dt><dd>Firebase Firestore · Firebase Hosting</dd></div>
-        <div><dt data-i18n="cs_proof">Bukti</dt><dd><a href="https://pos.opzsi.com" target="_blank" rel="noopener">pos.opzsi.com ↗</a><span class="proof-note" data-i18n="case1_proof">buka dan coba sendiri, sekarang.</span></dd></div>
-        <div><dt data-i18n="cs_proof2">Bukti lain</dt><dd><a href="https://github.com/afahru/opzsi" target="_blank" rel="noopener">github.com/afahru/opzsi ↗</a><span class="proof-note" data-i18n="case1_proof2">repo publik berisi profil perusahaan, daftar kapabilitas, dan rincian pengalaman migrasi serta administrasi SharePoint, termasuk versi asal, target, dan tools yang dipakai.</span></dd></div>
-        <div><dt data-i18n="cs_time">Waktu</dt><dd data-i18n="case1_time">Dibangun bertahap, terus dikembangkan sambil dipakai, bukan proyek sekali jadi lalu ditinggal.</dd></div>
+        <div><dt data-i18n="cs_proof">Bukti</dt><dd><a href="https://pos.opzsi.com" target="_blank" rel="noopener">pos.opzsi.com ↗</a><span class="proof-note" data-i18n="case1_proof">Buka aplikasinya dan coba langsung.</span></dd></div>
+        <div><dt data-i18n="cs_proof2">Bukti lain</dt><dd><a href="https://github.com/afahru/opzsi" target="_blank" rel="noopener">github.com/afahru/opzsi ↗</a><span class="proof-note" data-i18n="case1_proof2">Repo publik berisi profil perusahaan, daftar kapabilitas, dan rincian pengalaman migrasi serta administrasi SharePoint: versi asal, target, dan tools yang dipakai. Riwayat commit situs ini juga ada di sana.</span></dd></div>
       </dl>
-      <p class="case-foot" data-i18n="case1_foot">Kenapa ini penting buat Anda: standar yang sama kami pakai di proyek klien: sistem yang jalan dan dipakai, bukan demo.</p>
     </article>
 
   </div></section>
@@ -309,9 +316,9 @@ footer{padding:44px 0 36px}
       <div>
         <h2>Muhamad Fahrurrozi</h2>
         <p class="role" data-i18n="founder_role">PENDIRI · SHAREPOINT ENGINEER · BOGOR</p>
-        <p class="body" data-i18n="about_1">Saya yang Anda ajak diskusi, saya yang membangun, saya yang serah terima. Tidak ada tim sales, tidak ada proyek yang dilempar ke orang lain di tengah jalan.</p>
-        <p class="body" data-i18n="about_2">13 tahun bekerja dengan SharePoint dan Microsoft 365 di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan, termasuk penugasan terakhir di Kuala Lumpur. Microsoft Certified Professional sejak 2014. Optima Zetta Inovasi memang disengaja kecil. Kecil dengan sengaja, mendalam dalam keahlian.</p>
-        <p class="body" data-i18n="about_3">Klaim 13 tahun pengalaman dan Microsoft Certified Professional 2014 di halaman ini bisa Anda verifikasi sendiri lewat dua tautan di bawah: riwayat kerja di LinkedIn dan kode serta kontribusi di GitHub.</p>
+        <p class="body" data-i18n="about_1">Saya yang Anda ajak diskusi, saya yang membangun, dan saya yang menyerahkan hasilnya.</p>
+        <p class="body" data-i18n="about_2">Saya bekerja dengan SharePoint dan Microsoft 365 selama 13 tahun, di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan. Penugasan terakhir saya di Kuala Lumpur. Saya Microsoft Certified Professional sejak 2014.</p>
+        <p class="body" data-i18n="about_3">Anda bisa mencocokkan klaim 13 tahun dan MCP 2014 lewat dua tautan di bawah. Riwayat kerja ada di LinkedIn, kode dan kontribusi ada di GitHub.</p>
         <div class="founder-links">
           <a class="btn btn-line" href="https://www.linkedin.com/in/afahru" target="_blank" rel="noopener">linkedin.com/in/afahru ↗</a>
           <a class="btn btn-line" href="https://github.com/afahru" target="_blank" rel="noopener">github.com/afahru ↗</a>
@@ -327,11 +334,11 @@ footer{padding:44px 0 36px}
       <h2 data-i18n="faq_title">Pertanyaan yang biasanya muncul duluan.</h2>
     </div>
     <div class="faq-list">
-      <details><summary data-i18n="q1">Berapa biayanya?</summary><p data-i18n="a1">Tergantung ruang lingkup. Ruang lingkupnya kami kunci dulu di tahap pemetaan awal. Anda menerima angka tetap sebelum pengerjaan dimulai, bukan tagihan yang membengkak di tengah jalan. Diskusi awal 30 menit gratis dan tanpa komitmen.</p></details>
-      <details><summary data-i18n="q2">SharePoint kami masih versi lama (2010/2013), masih bisa dibantu?</summary><p data-i18n="a2">Bisa. Versi lama yang kami tangani tertulis di layanan migrasi: SharePoint 2007, 2010, dan 2013. Jalurnya dipetakan saat pemetaan awal: langsung ke SharePoint Online, atau bertahap lewat Server 2019, tergantung kondisi farm, volume data, dan kesiapan pengguna Anda.</p></details>
+      <details><summary data-i18n="q1">Berapa biayanya?</summary><p data-i18n="a1">Tergantung ruang lingkup. Ruang lingkup dikunci dulu di tahap pemetaan awal, jadi Anda menerima angka tetap sebelum pengerjaan dimulai, bukan tagihan yang membengkak di tengah jalan. Diskusi awal 30 menit gratis dan tanpa komitmen.</p></details>
+      <details><summary data-i18n="q2">SharePoint kami masih versi lama (2010 atau 2013). Masih bisa dibantu?</summary><p data-i18n="a2">Bisa. Versi lama yang kami tangani: SharePoint 2007, 2010, dan 2013. Jalur migrasinya dipetakan saat pemetaan awal: langsung ke SharePoint Online atau bertahap lewat Server 2019, tergantung kondisi farm, volume data, dan kesiapan pengguna.</p></details>
       <details><summary data-i18n="q3">Apa yang tidak dikerjakan Optima Zetta Inovasi?</summary><p data-i18n="a3">Audit keamanan tenant secara penuh dan manajemen lisensi Microsoft 365. Untuk dua hal itu kami arahkan ke partner spesialis. Kami lebih memilih menolak pekerjaan di luar keahlian daripada mengerjakannya setengah-setengah.</p></details>
-      <details><summary data-i18n="q4">Berapa lama migrasi biasanya berjalan?</summary><p data-i18n="a4">Ditentukan oleh volume data dan kondisi permission, bukan ditebak. Karena itu migrasi selalu dimulai dari batch uji coba kecil: dari situ estimasi jadwalnya jadi nyata dan tertulis di ruang lingkup, sebelum batch besar dijalankan.</p></details>
-      <details><summary data-i18n="q5">Bisa bekerja untuk perusahaan di luar Bogor / remote?</summary><p data-i18n="a5">Bisa. Basis kami di Bogor dan pekerjaan dilakukan dari Bogor. Komunikasi berjalan dalam Bahasa Indonesia maupun Inggris, sama seperti halaman ini yang tersedia dalam dua bahasa.</p></details>
+      <details><summary data-i18n="q4">Berapa lama migrasi biasanya berjalan?</summary><p data-i18n="a4">Tergantung volume data dan kondisi hak akses, bukan tebakan. Karena itu migrasi selalu dimulai dari batch uji coba kecil. Dari situ estimasi jadwal jadi nyata dan dituliskan di ruang lingkup sebelum batch besar dijalankan.</p></details>
+      <details><summary data-i18n="q5">Bisa bekerja untuk perusahaan di luar Bogor, secara remote?</summary><p data-i18n="a5">Bisa. Kami berbasis di Bogor dan pekerjaan dilakukan dari sana, termasuk untuk klien yang remote. Komunikasi bisa dalam Bahasa Indonesia atau Inggris, seperti halaman ini.</p></details>
     </div>
   </div></section>
 
@@ -349,7 +356,7 @@ footer{padding:44px 0 36px}
   <div class="foot">
     <div>
       <a href="#" class="logo" aria-label="Optima Zetta Inovasi"><strong>Optima Zetta Inovasi<span>.</span></strong></a>
-      <p class="motto-f"><span data-i18n="foot_motto">Kecil dengan sengaja. Mendalam dalam keahlian.</span><br><span data-i18n="foot_desc">Konsultan SharePoint & Microsoft 365, Bogor, Indonesia</span></p>
+      <p class="motto-f"><span data-i18n="foot_motto">Kecil dengan sengaja. Mendalam dalam keahlian.</span><br><span data-i18n="foot_desc">Konsultan SharePoint &amp; Microsoft 365, Bogor, Indonesia</span></p>
     </div>
     <div class="foot-links">
       <div class="lang-switch" role="group" aria-label="Language / Bahasa">
@@ -378,32 +385,32 @@ id:{
  hero_motto:"// Kecil dengan sengaja. Mendalam dalam keahlian.",
  cap1:"Konsultasi Teknologi Enterprise", cap2:"Microsoft 365 dan SharePoint", cap3:"Power Platform", cap4:"Rekayasa Cloud dan Platform", cap5:"Pengembangan Aplikasi", cap6:"Integrasi Sistem", cap7:"Modernisasi Teknologi",
  stack_label:"Stack", founder_role:"PENDIRI · SHAREPOINT ENGINEER · BOGOR", foot_motto:"Kecil dengan sengaja. Mendalam dalam keahlian.",
- hero_cta:"Diskusi 30 Menit", hero_cta2:"Lihat Bukti Kerja", hero_note:"Tanpa komitmen. Kalau kami bukan orang yang tepat, kami bilang terus terang.",
- cred1u:"tahun", cred1:"Pengalaman SharePoint di perbankan, telekomunikasi, manufaktur, pemerintahan, dan konsultan", cred2:"Microsoft Certified Professional: Muhamad Fahrurrozi, pendiri dan konsultan utama", cred3:"Migrasi SharePoint lintas versi dan tenant, pakai ShareGate & SPMT", cred4:"Produk kami sendiri, live dan dipakai dalam produksi. Lihat studi kasus di bawah.",
- svc_label:"Layanan", svc_title:"Migrasi, intranet, Power Platform, dan administrasi SharePoint Server.", svc_desc:"Setiap layanan ditulis dengan lingkungan awal, lingkup, dan stack-nya, supaya Anda tahu persis apa yang dibeli sebelum bicara harga.",
- s1t:"Migrasi SharePoint & Microsoft 365", s1d:"Pindahan dari Share Drive dan SharePoint 2007/2010/2013 ke SharePoint Server 2019 atau SharePoint Online. Termasuk pemetaan struktur, validasi permission, metadata, dan konsistensi dokumen setelah migrasi, bukan sekadar menyalin file.",
- s2t:"Intranet & Digital Workplace", s2d:"Intranet dan portal departemen di SharePoint Online dengan struktur yang jelas dan mudah dicari. Termasuk governance, struktur izin, dan kesiapan Copilot: konten dan permission dirapikan dulu sebelum AI-nya dinyalakan.",
- s3t:"Power Platform & Otomasi Proses", s3d:"Persetujuan dan proses manual yang berulang diubah jadi aplikasi dan alur kerja: Power Apps untuk input, Power Automate untuk alurnya, Power BI untuk laporannya. Termasuk manajemen dokumen dan integrasi antar sistem internal.",
- s4t:"Administrasi SharePoint Server", s4d:"Operasional farm SharePoint Server yang masih harus tetap jalan: monitoring, troubleshooting, patch validation, dokumentasi operasional, dan incident resolution. Berpengalaman langsung di farm three-tier SharePoint Server 2013.",
- notdo_t:"Yang tidak kami kerjakan", notdo_d:"Audit keamanan tenant secara penuh dan manajemen lisensi Microsoft 365 bukan layanan kami. Kalau itu yang Anda butuhkan, kami arahkan ke partner yang memang spesialis di sana, tanpa dipaksakan masuk ke ruang lingkup kami.",
+ hero_cta:"Diskusi 30 Menit", hero_cta2:"Lihat Bukti Kerja", hero_note:"Tanpa komitmen. Kalau kami bukan pihak yang tepat, kami akan bilang terus terang.",
+ cred1u:"tahun", cred1:"Pengalaman SharePoint di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan", cred2:"Microsoft Certified Professional: Muhamad Fahrurrozi, pendiri dan konsultan utama", cred3:"Migrasi dari SharePoint 2007, 2010, dan 2013 ke Server 2019 atau SharePoint Online, dengan ShareGate dan SPMT", cred4:"Produk kami sendiri, sudah live. Lihat studi kasus di bawah.",
+ svc_label:"Layanan", svc_title:"Migrasi, intranet, Power Platform, dan administrasi SharePoint Server.", svc_desc:"Setiap layanan ditulis dengan lingkup dan stack-nya, supaya Anda tahu apa yang dibeli sebelum bicara harga.",
+ s1t:"Migrasi SharePoint dan Microsoft 365", s1d:"Pindah dari Share Drive dan SharePoint 2007, 2010, atau 2013 ke SharePoint Server 2019 atau SharePoint Online. Mencakup pemetaan struktur serta pengecekan hak akses, metadata, dan konsistensi dokumen setelah migrasi. Bukan sekadar menyalin file.",
+ s2t:"Intranet dan Digital Workplace", s2d:"Intranet dan portal departemen di SharePoint Online, dengan struktur yang jelas dan mudah dicari. Mencakup tata kelola, struktur izin, dan kesiapan Copilot: konten dan hak akses dirapikan dulu sebelum fitur AI dinyalakan.",
+ s3t:"Power Platform dan Otomasi Proses", s3d:"Persetujuan dan proses manual yang berulang dijadikan aplikasi dan alur kerja: Power Apps untuk input, Power Automate untuk alurnya, Power BI untuk laporannya. Mencakup manajemen dokumen dan integrasi antarsistem internal.",
+ s4t:"Administrasi SharePoint Server", s4d:"Menjaga farm SharePoint Server yang masih harus tetap jalan: pemantauan, penelusuran masalah, validasi patch, dokumentasi operasional, dan penanganan insiden. Pengalaman langsung di farm SharePoint Server 2013 tiga lapis.",
+ notdo_t:"Yang tidak kami kerjakan", notdo_d:"Audit keamanan tenant secara penuh dan manajemen lisensi Microsoft 365 bukan layanan kami. Kalau Anda butuh itu, kami arahkan ke partner spesialis.",
  proc_label:"Cara Kerja", proc_title:"Empat langkah, ruang lingkup dikunci sebelum pengerjaan.", proc_desc:"Anda selalu tahu tahapnya sampai mana, apa hasil serah terimanya, dan berapa biayanya, sebelum pekerjaan besar dimulai.",
  p1t:"Diskusi awal", p1d:"30 menit, tanpa komitmen. Ceritakan kondisi SharePoint Anda sekarang: versi, masalahnya, dan targetnya.",
- p2t:"Pemetaan & ruang lingkup tetap", p2d:"Kami petakan lingkungan awal, volume data, dan risikonya. Hasilnya ruang lingkup tertulis dengan harga tetap.",
- p3t:"Bukti konsep / implementasi", p3d:"Migrasi dimulai dari batch uji coba kecil yang divalidasi. Aplikasi dimulai dari versi kerja yang bisa dicoba tim Anda, bukan slide.",
- p4t:"Training & serah terima", p4d:"Dokumentasi operasional, training admin, dan serah terima penuh. Sistemnya milik Anda, tidak terkunci di kami.",
- case_label:"Studi Kasus", case_title:"Satu produk yang live dan bisa Anda cek sendiri.", case_desc:"Hanya ada satu studi kasus di halaman ini: produk kami sendiri yang live. Buktinya ada dua dan keduanya bisa Anda periksa langsung, produknya sendiri dan repo publiknya. Tidak ada angka yang boleh dibuka untuk studi kasus ini, jadi tidak ada angka yang kami tulis.",
- skip:"Lewati ke konten", case1_sub:"Aplikasi kasir cloud yang kami rancang, bangun, dan operasikan sendiri, bukti cara kami bekerja, bukan portofolio pinjaman.",
- cs_goal:"Tujuan", cs_users:"Pengguna", cs_scope:"Lingkup", cs_proof:"Bukti", cs_proof2:"Bukti lain", cs_time:"Waktu", case1_goal:"Kasir untuk retail & F&B yang jalan tanpa server lokal, bisa dibuka dari perangkat apa saja.", case1_users:"Usaha retail & F&B, produk sendiri, berjalan di produksi.", case1_scope:"Keranjang belanja, stok per cabang, pembayaran tunai / QRIS / GoPay / OVO / kartu, void transaksi, laporan penjualan, backup harian.", case1_proof:"buka dan coba sendiri, sekarang.", case1_proof2:"repo publik berisi profil perusahaan, daftar kapabilitas, dan rincian pengalaman migrasi serta administrasi SharePoint, termasuk versi asal, target, dan tools yang dipakai.", case1_time:"Dibangun bertahap, terus dikembangkan sambil dipakai, bukan proyek sekali jadi lalu ditinggal.", case1_foot:"Kenapa ini penting buat Anda: standar yang sama kami pakai di proyek klien: sistem yang jalan dan dipakai, bukan demo.",
+ p2t:"Pemetaan dan ruang lingkup tetap", p2d:"Kami petakan lingkungan awal, volume data, dan risikonya. Hasilnya ruang lingkup tertulis dengan harga tetap.",
+ p3t:"Bukti konsep atau implementasi", p3d:"Migrasi dimulai dari batch uji coba kecil yang divalidasi. Aplikasi dimulai dari versi kerja yang bisa dicoba tim Anda, bukan slide.",
+ p4t:"Training dan serah terima", p4d:"Dokumentasi operasional, training admin, dan serah terima penuh. Sistemnya milik Anda dan tidak terkunci pada kami.",
+ case_label:"Studi Kasus", case_title:"Satu produk yang live dan bisa Anda cek sendiri.", case_desc:"Hanya ada satu studi kasus di halaman ini: produk kami sendiri. Ada dua bukti yang bisa Anda periksa langsung, yaitu produknya dan repo publiknya. Angka untuk kasus ini tidak dibuka, jadi tidak kami tulis.",
+ skip:"Lewati ke konten", case1_sub:"Aplikasi kasir cloud yang kami rancang, bangun, dan jalankan sendiri.",
+ cs_goal:"Tujuan", cs_users:"Pengguna", cs_scope:"Lingkup", cs_proof:"Bukti", cs_proof2:"Bukti lain", case1_goal:"Kasir untuk retail dan F&B yang berjalan tanpa server lokal dan dibuka lewat browser.", case1_users:"Ditujukan untuk usaha retail dan F&B. Angka pengguna tidak dibuka.", case1_scope:"Keranjang belanja, stok per cabang, pembayaran tunai, QRIS, GoPay, OVO, dan kartu, void transaksi, laporan penjualan, backup harian.", case1_proof:"Buka aplikasinya dan coba langsung.", case1_proof2:"Repo publik berisi profil perusahaan, daftar kapabilitas, dan rincian pengalaman migrasi serta administrasi SharePoint: versi asal, target, dan tools yang dipakai. Riwayat commit situs ini juga ada di sana.",
  about_label:"Tentang",
- about_1:"Saya yang Anda ajak diskusi, saya yang membangun, saya yang serah terima. Tidak ada tim sales, tidak ada proyek yang dilempar ke orang lain di tengah jalan.",
- about_2:"13 tahun bekerja dengan SharePoint dan Microsoft 365 di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan, termasuk penugasan terakhir di Kuala Lumpur. Microsoft Certified Professional sejak 2014. Optima Zetta Inovasi memang disengaja kecil. Kecil dengan sengaja, mendalam dalam keahlian.",
- about_3:"Klaim 13 tahun pengalaman dan Microsoft Certified Professional 2014 di halaman ini bisa Anda verifikasi sendiri lewat dua tautan di bawah: riwayat kerja di LinkedIn dan kode serta kontribusi di GitHub.",
+ about_1:"Saya yang Anda ajak diskusi, saya yang membangun, dan saya yang menyerahkan hasilnya.",
+ about_2:"Saya bekerja dengan SharePoint dan Microsoft 365 selama 13 tahun, di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan. Penugasan terakhir saya di Kuala Lumpur. Saya Microsoft Certified Professional sejak 2014.",
+ about_3:"Anda bisa mencocokkan klaim 13 tahun dan MCP 2014 lewat dua tautan di bawah. Riwayat kerja ada di LinkedIn, kode dan kontribusi ada di GitHub.",
  faq_title:"Pertanyaan yang biasanya muncul duluan.",
- q1:"Berapa biayanya?", a1:"Tergantung ruang lingkup. Ruang lingkupnya kami kunci dulu di tahap pemetaan awal. Anda menerima angka tetap sebelum pengerjaan dimulai, bukan tagihan yang membengkak di tengah jalan. Diskusi awal 30 menit gratis dan tanpa komitmen.",
- q2:"SharePoint kami masih versi lama (2010/2013), masih bisa dibantu?", a2:"Bisa. Versi lama yang kami tangani tertulis di layanan migrasi: SharePoint 2007, 2010, dan 2013. Jalurnya dipetakan saat pemetaan awal: langsung ke SharePoint Online, atau bertahap lewat Server 2019, tergantung kondisi farm, volume data, dan kesiapan pengguna Anda.",
+ q1:"Berapa biayanya?", a1:"Tergantung ruang lingkup. Ruang lingkup dikunci dulu di tahap pemetaan awal, jadi Anda menerima angka tetap sebelum pengerjaan dimulai, bukan tagihan yang membengkak di tengah jalan. Diskusi awal 30 menit gratis dan tanpa komitmen.",
+ q2:"SharePoint kami masih versi lama (2010 atau 2013). Masih bisa dibantu?", a2:"Bisa. Versi lama yang kami tangani: SharePoint 2007, 2010, dan 2013. Jalur migrasinya dipetakan saat pemetaan awal: langsung ke SharePoint Online atau bertahap lewat Server 2019, tergantung kondisi farm, volume data, dan kesiapan pengguna.",
  q3:"Apa yang tidak dikerjakan Optima Zetta Inovasi?", a3:"Audit keamanan tenant secara penuh dan manajemen lisensi Microsoft 365. Untuk dua hal itu kami arahkan ke partner spesialis. Kami lebih memilih menolak pekerjaan di luar keahlian daripada mengerjakannya setengah-setengah.",
- q4:"Berapa lama migrasi biasanya berjalan?", a4:"Ditentukan oleh volume data dan kondisi permission, bukan ditebak. Karena itu migrasi selalu dimulai dari batch uji coba kecil: dari situ estimasi jadwalnya jadi nyata dan tertulis di ruang lingkup, sebelum batch besar dijalankan.",
- q5:"Bisa bekerja untuk perusahaan di luar Bogor / remote?", a5:"Bisa. Basis kami di Bogor dan pekerjaan dilakukan dari Bogor. Komunikasi berjalan dalam Bahasa Indonesia maupun Inggris, sama seperti halaman ini yang tersedia dalam dua bahasa.",
+ q4:"Berapa lama migrasi biasanya berjalan?", a4:"Tergantung volume data dan kondisi hak akses, bukan tebakan. Karena itu migrasi selalu dimulai dari batch uji coba kecil. Dari situ estimasi jadwal jadi nyata dan dituliskan di ruang lingkup sebelum batch besar dijalankan.",
+ q5:"Bisa bekerja untuk perusahaan di luar Bogor, secara remote?", a5:"Bisa. Kami berbasis di Bogor dan pekerjaan dilakukan dari sana, termasuk untuk klien yang remote. Komunikasi bisa dalam Bahasa Indonesia atau Inggris, seperti halaman ini.",
  contact_label:"Kontak", contact_title:"Mulai dari diskusi 30 menit.", contact_desc:"Ceritakan kondisi SharePoint Anda sekarang: versi berapa, masalahnya apa, targetnya ke mana. Anda bicara langsung dengan yang akan mengerjakannya.", contact_cta:"Diskusi 30 Menit: hello@opzsi.com", contact_alt:"Atau hubungi lewat",
  foot_desc:"Konsultan SharePoint & Microsoft 365, Bogor, Indonesia", foot_rights:"Hak cipta dilindungi.", foot_arch:"Statis sebagai dasar · Terkendali versi · Keamanan dirancang sejak awal"
 },
@@ -417,31 +424,31 @@ en:{
  cap1:"Enterprise Technology Consulting", cap2:"Microsoft 365 and SharePoint", cap3:"Power Platform", cap4:"Cloud and Platform Engineering", cap5:"Application Development", cap6:"Systems Integration", cap7:"Technology Modernization",
  stack_label:"Stack", founder_role:"FOUNDER · SHAREPOINT ENGINEER · BOGOR", foot_motto:"Small by design. Deep by expertise.",
  hero_cta:"Book a 30-Minute Call", hero_cta2:"See the Proof", hero_note:"No commitment. If we are not the right fit, we will tell you straight.",
- cred1u:"years", cred1:"SharePoint experience across banking, telecommunications, manufacturing, government, and consulting", cred2:"Microsoft Certified Professional: Muhamad Fahrurrozi, founder and principal consultant", cred3:"SharePoint migration across versions and tenants, with ShareGate & SPMT", cred4:"Our own product, live and running in production. See the case study below.",
- svc_label:"Services", svc_title:"Migration, intranet, Power Platform, and SharePoint Server administration.", svc_desc:"Every service is written with its starting environment, scope, and stack, so you know exactly what you are buying before we talk price.",
- s1t:"SharePoint & Microsoft 365 Migration", s1d:"Moving from Share Drives and SharePoint 2007/2010/2013 to SharePoint Server 2019 or SharePoint Online. Includes structure mapping plus validation of permissions, metadata, and document consistency after migration, not just copying files.",
- s2t:"Intranet & Digital Workplace", s2d:"Intranets and department portals on SharePoint Online with a clear structure that people can actually search. Includes governance, permission structure, and Copilot readiness: content and permissions are cleaned up first, before the AI is enabled.",
- s3t:"Power Platform & Process Automation", s3d:"Approvals and repetitive manual processes turned into apps and workflows: Power Apps for input, Power Automate for the flow, Power BI for reporting. Includes document management and integration between internal systems.",
- s4t:"SharePoint Server Administration", s4d:"Keeping on-premise SharePoint farms running: monitoring, troubleshooting, patch validation, operational documentation, and incident resolution. Hands-on experience with a three-tier SharePoint Server 2013 farm.",
- notdo_t:"What we don't do", notdo_d:"Full tenant security audits and Microsoft 365 license management are not our services. If that is what you need, we will point you to a partner who specializes in it, without forcing it into our scope.",
+ cred1u:"years", cred1:"SharePoint experience across banking, telecommunications, manufacturing, government, and consulting firms", cred2:"Microsoft Certified Professional: Muhamad Fahrurrozi, founder and principal consultant", cred3:"Migration from SharePoint 2007, 2010, and 2013 to Server 2019 or SharePoint Online, with ShareGate and SPMT", cred4:"Our own product, live now. See the case study below.",
+ svc_label:"Services", svc_title:"Migration, intranet, Power Platform, and SharePoint Server administration.", svc_desc:"Each service lists its scope and stack, so you know what you are buying before we talk price.",
+ s1t:"SharePoint and Microsoft 365 Migration", s1d:"Moving from Share Drives and SharePoint 2007, 2010, or 2013 to SharePoint Server 2019 or SharePoint Online. Covers structure mapping and checks on permissions, metadata, and document consistency after the move. Not just copying files.",
+ s2t:"Intranet and Digital Workplace", s2d:"Intranets and department portals on SharePoint Online, with a clear structure that is easy to search. Covers governance, permission structure, and Copilot readiness: content and permissions are cleaned up before the AI features are turned on.",
+ s3t:"Power Platform and Process Automation", s3d:"Approvals and repetitive manual processes become apps and workflows: Power Apps for input, Power Automate for the flow, Power BI for reporting. Covers document management and integration between internal systems.",
+ s4t:"SharePoint Server Administration", s4d:"Keeping SharePoint Server farms running: monitoring, troubleshooting, patch validation, operational documentation, and incident resolution. Hands-on experience with a three-tier SharePoint Server 2013 farm.",
+ notdo_t:"What we do not do", notdo_d:"Full tenant security audits and Microsoft 365 license management are not our services. If you need them, we refer you to a specialist partner.",
  proc_label:"How We Work", proc_title:"Four steps, scope locked before build.", proc_desc:"You always know which stage we are in, what the deliverable is, and what it costs, before the heavy work starts.",
  p1t:"Intro call", p1d:"30 minutes, no commitment. Tell us about your SharePoint today: version, problems, and goals.",
- p2t:"Discovery & fixed scope", p2d:"We map the starting environment, data volume, and risks. The output is a written scope with a fixed price.",
- p3t:"Proof of concept / build", p3d:"Migrations start with a small validated pilot batch. Apps start with a working version your team can try, not slides.",
- p4t:"Training & handover", p4d:"Operational documentation, admin training, and full handover. The system is yours, not locked to us.",
- case_label:"Case Studies", case_title:"One live product you can check for yourself.", case_desc:"There is only one case study on this page: our own product, live. It comes with two proofs you can check directly, the product itself and its public repository. No figures can be shared for this case study, so no figures are written here.",
- skip:"Skip to content", case1_sub:"A cloud point-of-sale app we designed, built, and operate ourselves, proof of how we work, not a borrowed portfolio.",
- cs_goal:"Goal", cs_users:"Users", cs_scope:"Scope", cs_proof:"Proof", cs_proof2:"More proof", cs_time:"Timeframe", case1_goal:"A point of sale for retail & F&B that runs with no local server, openable from any device.", case1_users:"Retail & F&B businesses, our own product, running in production.", case1_scope:"Cart, per-branch stock, cash / QRIS / GoPay / OVO / card payments, transaction voids, sales reports, daily backups.", case1_proof:"open it and try it yourself, right now.", case1_proof2:"a public repository with the company profile, the capability list, and details of the SharePoint migration and administration experience, including source versions, target, and tools used.", case1_time:"Built in stages and continuously improved while in use, not a one-off project left behind.", case1_foot:"Why this matters to you: the same standard we apply to client work: systems that run and get used, not demos.",
+ p2t:"Mapping and fixed scope", p2d:"We map the starting environment, data volume, and risks. The output is a written scope with a fixed price.",
+ p3t:"Proof of concept or implementation", p3d:"Migrations start with a small validated pilot batch. Apps start with a working version your team can try, not slides.",
+ p4t:"Training and handover", p4d:"Operational documentation, admin training, and full handover. The system is yours, not locked to us.",
+ case_label:"Case Studies", case_title:"One live product you can check for yourself.", case_desc:"There is only one case study on this page: our own product. Two proofs are open for you to check, the product itself and its public repository. Figures for this case are not disclosed, so none are written here.",
+ skip:"Skip to content", case1_sub:"A cloud point-of-sale app we designed, built, and run ourselves.",
+ cs_goal:"Goal", cs_users:"Users", cs_scope:"Scope", cs_proof:"Proof", cs_proof2:"More proof", case1_goal:"A point of sale for retail and F&B that runs without a local server and opens in a browser.", case1_users:"Aimed at retail and F&B businesses. User numbers are not disclosed.", case1_scope:"Cart, per-branch stock, cash, QRIS, GoPay, OVO, and card payments, transaction voids, sales reports, daily backups.", case1_proof:"Open the app and try it directly.", case1_proof2:"A public repository with the company profile, the capability list, and details of SharePoint migration and administration experience: source versions, targets, and tools used. The commit history of this site is there too.",
  about_label:"About",
- about_1:"I am the person you talk to, the person who builds it, and the person who hands it over. No sales team, no project passed to someone else halfway through.",
- about_2:"13 years working with SharePoint and Microsoft 365 across banking, telecommunications, manufacturing, government, and consulting firms, including a recent assignment in Kuala Lumpur. Microsoft Certified Professional since 2014. Optima Zetta Inovasi is deliberately small: small by design, deep by expertise.",
- about_3:"The 13 years of experience and Microsoft Certified Professional 2014 claims on this page can be verified through the two links below: work history on LinkedIn and code and contributions on GitHub.",
+ about_1:"I am the person you talk to, the one who builds it, and the one who hands it over.",
+ about_2:"I have worked with SharePoint and Microsoft 365 for 13 years, across banking, telecommunications, manufacturing, government, and consulting firms. My most recent assignment was in Kuala Lumpur. I have been a Microsoft Certified Professional since 2014.",
+ about_3:"You can check the 13 years and the 2014 MCP claim through the two links below. Work history is on LinkedIn. Code and contributions are on GitHub.",
  faq_title:"The questions that usually come first.",
- q1:"What does it cost?", a1:"It depends on scope, and scope is fixed during discovery. You get a fixed figure before build starts, not an invoice that grows halfway through. The 30-minute intro call is free, with no commitment.",
- q2:"Our SharePoint is still an old version (2010/2013). Can you still help?", a2:"Yes. The old versions we handle are listed in the migration service: SharePoint 2007, 2010, and 2013. The path is mapped during discovery: straight to SharePoint Online, or in stages via Server 2019, depending on your farm's condition, data volume, and user readiness.",
+ q1:"What does it cost?", a1:"It depends on scope. Scope is locked in the initial mapping stage, so you get a fixed figure before work starts, not an invoice that grows halfway through. The 30-minute intro call is free and has no commitment.",
+ q2:"Our SharePoint is an older version (2010 or 2013). Can you still help?", a2:"Yes. The older versions we handle are SharePoint 2007, 2010, and 2013. The migration path is mapped in the initial mapping stage: straight to SharePoint Online, or in stages via Server 2019, depending on the farm's condition, data volume, and user readiness.",
  q3:"What does Optima Zetta Inovasi not do?", a3:"Full tenant security audits and Microsoft 365 license management. For those two, we refer you to a specialist partner. We would rather decline work outside our expertise than do it halfway.",
- q4:"How long does a migration usually take?", a4:"It is set by data volume and permission conditions, not guessed. That is why every migration starts with a small pilot batch: the schedule estimate becomes real and written into the scope before the large batches run.",
- q5:"Can you work for companies outside Bogor / remotely?", a5:"Yes. We are based in Bogor and the work is done from Bogor. Communication runs in Indonesian or English, just as this page is available in both languages.",
+ q4:"How long does a migration usually take?", a4:"It depends on data volume and permission conditions, not a guess. That is why every migration starts with a small pilot batch. From it the schedule estimate becomes real and goes into the written scope before the large batches run.",
+ q5:"Can you work with companies outside Bogor, remotely?", a5:"Yes. We are based in Bogor and do the work from there, including for remote clients. We communicate in Indonesian or English, as this page does.",
  contact_label:"Contact", contact_title:"Start with a 30-minute call.", contact_desc:"Tell us about your SharePoint today: which version, what the problem is, where you want it to go. You talk directly to the person who will do the work.", contact_cta:"Book a 30-Minute Call: hello@opzsi.com", contact_alt:"Or reach out via",
  foot_desc:"SharePoint & Microsoft 365 Consultant, Bogor, Indonesia", foot_rights:"All rights reserved.", foot_arch:"Static first · Version controlled · Security by design"
 }};
