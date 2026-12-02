@@ -24,3 +24,13 @@ Requests that left the file origin: 0. No third-party font request.
 U+2192 in "2007 → 2019 / Online" and U+2197 on external links render as an empty box. Evidence: `font-arrow-2192.png`, `font-arrow-2197.png`, and canvas `measureText` widths for both glyphs equal the missing-glyph width in Manrope, Inter, and JetBrains Mono. The Fontsource latin subset does not contain either glyph. Text was not changed.
 
 Options for the owner: (a) replace the glyphs with plain text, (b) add a subset that includes U+2192 and U+2197, (c) draw the arrow with CSS. None applied.
+
+## Re-run on the final Stage 3 file (ID mode, both viewports)
+Platform font painted, 1440 and 390 identical:
+- H1 and H2: Manrope ExtraBold (custom file)
+- Body (hero lead, service text): Inter (custom file); buttons: Inter SemiBold
+- Mono labels and capability list: JetBrains Mono; language buttons: JetBrains Mono Medium
+Loaded faces: Inter 400/500/600, Manrope 700/800, JetBrains Mono 400/500/600. Requests outside file origin: 0.
+
+## Touch target lock, ID and EN, all five widths (every a, button, summary)
+id-1440: 30 checked, 0 under. id-900, id-560, id-390, id-360: 25 checked, 0 under. Same for en-1440, en-900, en-560, en-390, en-360. Horizontal scroll width equals viewport in all ten runs. Language buttons are 52 x 44 everywhere.

@@ -1,0 +1,137 @@
+lang=en
+title=Optima Zetta Inovasi | SharePoint & Microsoft 365 Consulting
+mailto=mailto:hello@opzsi.com?subject=30-minute%20discussion%3A%20SharePoint%20%2F%20Microsoft%20365
+Skip to content
+Optima Zetta Inovasi
+.
+Services
+How We Work
+Case Studies
+About
+FAQ
+ID
+EN
+Book a 30-Minute Call
+OPTIMA ZETTA INOVASI ·
+BOGOR, INDONESIA
+Engineering systems. Enabling outcomes.
+We partner with organizations to design and build on the Microsoft ecosystem.
+We put SharePoint and Microsoft 365 in order for banks, manufacturers, and government institutions. An intranet people use every day, not one that looks good in a demo and goes quiet after launch.
+// Small by design. Deep by expertise.
+Book a 30-Minute Call
+See the Proof
+No commitment. If we are not the right fit, we will tell you straight.
+Capabilities
+Enterprise Technology Consulting
+Microsoft 365 and SharePoint
+Power Platform
+Cloud and Platform Engineering
+Application Development
+Systems Integration
+Technology Modernization
+13
+years
+SharePoint experience across banking, telecommunications, manufacturing, government, and consulting firms
+MCP 2014
+Microsoft Certified Professional: Muhamad Fahrurrozi, founder and principal consultant
+2007 → 2019 / Online
+Migration from SharePoint 2007, 2010, and 2013 to Server 2019 or SharePoint Online, with ShareGate and SPMT
+pos.opzsi.com
+Our own product, live now. See the case study below.
+Services
+Migration, intranet, Power Platform, and SharePoint Server administration.
+Each service lists its scope and stack, so you know what you are buying before we talk price.
+/01
+SharePoint and Microsoft 365 Migration
+Moving from Share Drives and SharePoint 2007, 2010, or 2013 to SharePoint Server 2019 or SharePoint Online. Covers structure mapping and checks on permissions, metadata, and document consistency after the move. Not just copying files.
+Stack
+ShareGate · SPMT · PnP PowerShell · Microsoft Graph
+/02
+Intranet and Digital Workplace
+Intranets and department portals on SharePoint Online, with a clear structure that is easy to search. Covers governance, permission structure, and Copilot readiness: content and permissions are cleaned up before the AI features are turned on.
+Stack
+SharePoint Online · SPFx · pnpjs · Entra ID · Microsoft Teams
+/03
+Power Platform and Process Automation
+Approvals and repetitive manual processes become apps and workflows: Power Apps for input, Power Automate for the flow, Power BI for reporting. Covers document management and integration between internal systems.
+Stack
+Power Apps · Power Automate · Power BI · Dataverse
+/04
+SharePoint Server Administration
+Keeping SharePoint Server farms running: monitoring, troubleshooting, patch validation, operational documentation, and incident resolution. Hands-on experience with a three-tier SharePoint Server 2013 farm.
+Stack
+SharePoint Server 2013/2019 · SSRS · PnP PowerShell
+What we do not do
+Full tenant security audits and Microsoft 365 license management are not our services. If you need them, we refer you to a specialist partner.
+How We Work
+Four steps, scope locked before build.
+You always know which stage we are in, what the deliverable is, and what it costs, before the heavy work starts.
+01
+Intro call
+30 minutes, no commitment. Tell us about your SharePoint today: version, problems, and goals.
+02
+Mapping and fixed scope
+We map the starting environment, data volume, and risks. The output is a written scope with a fixed price.
+03
+Proof of concept or implementation
+Migrations start with a small validated pilot batch. Apps start with a working version your team can try, not slides.
+04
+Training and handover
+Operational documentation, admin training, and full handover. The system is yours, not locked to us.
+Case Studies
+One live product you can check for yourself.
+There is only one case study on this page: our own product. Two proofs are open for you to check, the product itself and its public repository. Figures for this case are not disclosed, so none are written here.
+Optima Zetta Inovasi POS
+A cloud point-of-sale app we designed, built, and run ourselves.
+Goal
+A point of sale for retail and F&B that runs without a local server and opens in a browser.
+Users
+Aimed at retail and F&B businesses. User numbers are not disclosed.
+Scope
+Cart, per-branch stock, cash, QRIS, GoPay, OVO, and card payments, transaction voids, sales reports, daily backups.
+Stack
+Firebase Firestore · Firebase Hosting
+Proof
+pos.opzsi.com ↗
+Open the app and try it directly.
+More proof
+github.com/afahru/opzsi ↗
+A public repository with the company profile, the capability list, and details of SharePoint migration and administration experience: source versions, targets, and tools used. The commit history of this site is there too.
+About
+Muhamad Fahrurrozi
+FOUNDER · SHAREPOINT ENGINEER · BOGOR
+I am the person you talk to, the one who builds it, and the one who hands it over.
+I have worked with SharePoint and Microsoft 365 for 13 years, across banking, telecommunications, manufacturing, government, and consulting firms. My most recent assignment was in Kuala Lumpur. I have been a Microsoft Certified Professional since 2014.
+You can check the 13 years and the 2014 MCP claim through the two links below. Work history is on LinkedIn. Code and contributions are on GitHub.
+linkedin.com/in/afahru ↗
+github.com/afahru ↗
+FAQ
+The questions that usually come first.
+What does it cost?
+It depends on scope. Scope is locked in the initial mapping stage, so you get a fixed figure before work starts, not an invoice that grows halfway through. The 30-minute intro call is free and has no commitment.
+Our SharePoint is an older version (2010 or 2013). Can you still help?
+Yes. The older versions we handle are SharePoint 2007, 2010, and 2013. The migration path is mapped in the initial mapping stage: straight to SharePoint Online, or in stages via Server 2019, depending on the farm's condition, data volume, and user readiness.
+What does Optima Zetta Inovasi not do?
+Full tenant security audits and Microsoft 365 license management. For those two, we refer you to a specialist partner. We would rather decline work outside our expertise than do it halfway.
+How long does a migration usually take?
+It depends on data volume and permission conditions, not a guess. That is why every migration starts with a small pilot batch. From it the schedule estimate becomes real and goes into the written scope before the large batches run.
+Can you work with companies outside Bogor, remotely?
+Yes. We are based in Bogor and do the work from there, including for remote clients. We communicate in Indonesian or English, as this page does.
+Contact
+Start with a 30-minute call.
+Tell us about your SharePoint today: which version, what the problem is, where you want it to go. You talk directly to the person who will do the work.
+Book a 30-Minute Call: hello@opzsi.com
+Or reach out via
+LinkedIn ↗
+Optima Zetta Inovasi
+.
+Small by design. Deep by expertise.
+SharePoint & Microsoft 365 Consultant, Bogor, Indonesia
+ID
+EN
+LinkedIn: Optima Zetta Inovasi ↗
+GitHub: Optima Zetta Inovasi ↗
+pos.opzsi.com ↗
+© 2026 Optima Zetta Inovasi.
+All rights reserved.
+Static first · Version controlled · Security by design

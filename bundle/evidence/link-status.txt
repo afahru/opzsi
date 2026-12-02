@@ -1,0 +1,17 @@
+Link status check, run from the sandbox on 2026-12-02T13:41:25Z
+Sandbox network mode: INTEGRATIONS_ONLY. Direct HTTP to non-allowlisted hosts is blocked.
+
+curl https://pos.opzsi.com -> http=000 exit=7 curl: (7) CONNECT tunnel failed, response 403
+curl https://github.com/afahru/opzsi -> http=000 exit=7 curl: (7) CONNECT tunnel failed, response 403
+curl https://github.com/afahru -> http=000 exit=7 curl: (7) CONNECT tunnel failed, response 403
+curl https://www.linkedin.com/in/afahru -> http=000 exit=7 curl: (7) CONNECT tunnel failed, response 403
+curl https://github.com/opzsi -> http=000 exit=7 curl: (7) CONNECT tunnel failed, response 403
+curl https://www.linkedin.com/company/opzsi -> http=000 exit=7 curl: (7) CONNECT tunnel failed, response 403
+
+git over HTTPS (works through the integration gateway):
+git ls-remote https://github.com/afahru/opzsi.git HEAD:
+6d771b48c87a74761c673baf707057e2253a2957	HEAD
+git ls-remote https://github.com/afahru/afahru.git HEAD:
+fatal: repository 'https://us-east-1.gateway.connections.autonomous-agents.kiro.dev/github/afahru/afahru.git/' not found
+git ls-remote https://github.com/opzsi/opzsi.git HEAD:
+7ef25f4e6c1d442aba30adfe0c8b7d3445ea408b	HEAD

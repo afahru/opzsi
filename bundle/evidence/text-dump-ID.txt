@@ -1,0 +1,137 @@
+lang=id
+title=Optima Zetta Inovasi | SharePoint & Microsoft 365
+mailto=mailto:hello@opzsi.com?subject=Diskusi%2030%20menit%3A%20SharePoint%20%2F%20Microsoft%20365
+Lewati ke konten
+Optima Zetta Inovasi
+.
+Layanan
+Cara Kerja
+Studi Kasus
+Tentang
+FAQ
+ID
+EN
+Diskusi 30 Menit
+OPTIMA ZETTA INOVASI ·
+BOGOR, INDONESIA
+Engineering systems. Enabling outcomes.
+Kami bermitra dengan organisasi untuk merancang dan membangun di ekosistem Microsoft.
+Kami rapikan SharePoint dan Microsoft 365 untuk bank, manufaktur, dan instansi pemerintah. Intranet yang dipakai tiap hari, bukan yang bagus saat demo lalu sepi setelah diluncurkan.
+// Kecil dengan sengaja. Mendalam dalam keahlian.
+Diskusi 30 Menit
+Lihat Bukti Kerja
+Tanpa komitmen. Kalau kami bukan pihak yang tepat, kami akan bilang terus terang.
+Kapabilitas
+Konsultasi Teknologi Enterprise
+Microsoft 365 dan SharePoint
+Power Platform
+Rekayasa Cloud dan Platform
+Pengembangan Aplikasi
+Integrasi Sistem
+Modernisasi Teknologi
+13
+tahun
+Pengalaman SharePoint di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan
+MCP 2014
+Microsoft Certified Professional: Muhamad Fahrurrozi, pendiri dan konsultan utama
+2007 → 2019 / Online
+Migrasi dari SharePoint 2007, 2010, dan 2013 ke Server 2019 atau SharePoint Online, dengan ShareGate dan SPMT
+pos.opzsi.com
+Produk kami sendiri, sudah live. Lihat studi kasus di bawah.
+Layanan
+Migrasi, intranet, Power Platform, dan administrasi SharePoint Server.
+Setiap layanan ditulis dengan lingkup dan stack-nya, supaya Anda tahu apa yang dibeli sebelum bicara harga.
+/01
+Migrasi SharePoint dan Microsoft 365
+Pindah dari Share Drive dan SharePoint 2007, 2010, atau 2013 ke SharePoint Server 2019 atau SharePoint Online. Mencakup pemetaan struktur serta pengecekan hak akses, metadata, dan konsistensi dokumen setelah migrasi. Bukan sekadar menyalin file.
+Stack
+ShareGate · SPMT · PnP PowerShell · Microsoft Graph
+/02
+Intranet dan Digital Workplace
+Intranet dan portal departemen di SharePoint Online, dengan struktur yang jelas dan mudah dicari. Mencakup tata kelola, struktur izin, dan kesiapan Copilot: konten dan hak akses dirapikan dulu sebelum fitur AI dinyalakan.
+Stack
+SharePoint Online · SPFx · pnpjs · Entra ID · Microsoft Teams
+/03
+Power Platform dan Otomasi Proses
+Persetujuan dan proses manual yang berulang dijadikan aplikasi dan alur kerja: Power Apps untuk input, Power Automate untuk alurnya, Power BI untuk laporannya. Mencakup manajemen dokumen dan integrasi antarsistem internal.
+Stack
+Power Apps · Power Automate · Power BI · Dataverse
+/04
+Administrasi SharePoint Server
+Menjaga farm SharePoint Server yang masih harus tetap jalan: pemantauan, penelusuran masalah, validasi patch, dokumentasi operasional, dan penanganan insiden. Pengalaman langsung di farm SharePoint Server 2013 tiga lapis.
+Stack
+SharePoint Server 2013/2019 · SSRS · PnP PowerShell
+Yang tidak kami kerjakan
+Audit keamanan tenant secara penuh dan manajemen lisensi Microsoft 365 bukan layanan kami. Kalau Anda butuh itu, kami arahkan ke partner spesialis.
+Cara Kerja
+Empat langkah, ruang lingkup dikunci sebelum pengerjaan.
+Anda selalu tahu tahapnya sampai mana, apa hasil serah terimanya, dan berapa biayanya, sebelum pekerjaan besar dimulai.
+01
+Diskusi awal
+30 menit, tanpa komitmen. Ceritakan kondisi SharePoint Anda sekarang: versi, masalahnya, dan targetnya.
+02
+Pemetaan dan ruang lingkup tetap
+Kami petakan lingkungan awal, volume data, dan risikonya. Hasilnya ruang lingkup tertulis dengan harga tetap.
+03
+Bukti konsep atau implementasi
+Migrasi dimulai dari batch uji coba kecil yang divalidasi. Aplikasi dimulai dari versi kerja yang bisa dicoba tim Anda, bukan slide.
+04
+Training dan serah terima
+Dokumentasi operasional, training admin, dan serah terima penuh. Sistemnya milik Anda dan tidak terkunci pada kami.
+Studi Kasus
+Satu produk yang live dan bisa Anda cek sendiri.
+Hanya ada satu studi kasus di halaman ini: produk kami sendiri. Ada dua bukti yang bisa Anda periksa langsung, yaitu produknya dan repo publiknya. Angka untuk kasus ini tidak dibuka, jadi tidak kami tulis.
+Optima Zetta Inovasi POS
+Aplikasi kasir cloud yang kami rancang, bangun, dan jalankan sendiri.
+Tujuan
+Kasir untuk retail dan F&B yang berjalan tanpa server lokal dan dibuka lewat browser.
+Pengguna
+Ditujukan untuk usaha retail dan F&B. Angka pengguna tidak dibuka.
+Lingkup
+Keranjang belanja, stok per cabang, pembayaran tunai, QRIS, GoPay, OVO, dan kartu, void transaksi, laporan penjualan, backup harian.
+Stack
+Firebase Firestore · Firebase Hosting
+Bukti
+pos.opzsi.com ↗
+Buka aplikasinya dan coba langsung.
+Bukti lain
+github.com/afahru/opzsi ↗
+Repo publik berisi profil perusahaan, daftar kapabilitas, dan rincian pengalaman migrasi serta administrasi SharePoint: versi asal, target, dan tools yang dipakai. Riwayat commit situs ini juga ada di sana.
+Tentang
+Muhamad Fahrurrozi
+PENDIRI · SHAREPOINT ENGINEER · BOGOR
+Saya yang Anda ajak diskusi, saya yang membangun, dan saya yang menyerahkan hasilnya.
+Saya bekerja dengan SharePoint dan Microsoft 365 selama 13 tahun, di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan. Penugasan terakhir saya di Kuala Lumpur. Saya Microsoft Certified Professional sejak 2014.
+Anda bisa mencocokkan klaim 13 tahun dan MCP 2014 lewat dua tautan di bawah. Riwayat kerja ada di LinkedIn, kode dan kontribusi ada di GitHub.
+linkedin.com/in/afahru ↗
+github.com/afahru ↗
+FAQ
+Pertanyaan yang biasanya muncul duluan.
+Berapa biayanya?
+Tergantung ruang lingkup. Ruang lingkup dikunci dulu di tahap pemetaan awal, jadi Anda menerima angka tetap sebelum pengerjaan dimulai, bukan tagihan yang membengkak di tengah jalan. Diskusi awal 30 menit gratis dan tanpa komitmen.
+SharePoint kami masih versi lama (2010 atau 2013). Masih bisa dibantu?
+Bisa. Versi lama yang kami tangani: SharePoint 2007, 2010, dan 2013. Jalur migrasinya dipetakan saat pemetaan awal: langsung ke SharePoint Online atau bertahap lewat Server 2019, tergantung kondisi farm, volume data, dan kesiapan pengguna.
+Apa yang tidak dikerjakan Optima Zetta Inovasi?
+Audit keamanan tenant secara penuh dan manajemen lisensi Microsoft 365. Untuk dua hal itu kami arahkan ke partner spesialis. Kami lebih memilih menolak pekerjaan di luar keahlian daripada mengerjakannya setengah-setengah.
+Berapa lama migrasi biasanya berjalan?
+Tergantung volume data dan kondisi hak akses, bukan tebakan. Karena itu migrasi selalu dimulai dari batch uji coba kecil. Dari situ estimasi jadwal jadi nyata dan dituliskan di ruang lingkup sebelum batch besar dijalankan.
+Bisa bekerja untuk perusahaan di luar Bogor, secara remote?
+Bisa. Kami berbasis di Bogor dan pekerjaan dilakukan dari sana, termasuk untuk klien yang remote. Komunikasi bisa dalam Bahasa Indonesia atau Inggris, seperti halaman ini.
+Kontak
+Mulai dari diskusi 30 menit.
+Ceritakan kondisi SharePoint Anda sekarang: versi berapa, masalahnya apa, targetnya ke mana. Anda bicara langsung dengan yang akan mengerjakannya.
+Diskusi 30 Menit: hello@opzsi.com
+Atau hubungi lewat
+LinkedIn ↗
+Optima Zetta Inovasi
+.
+Kecil dengan sengaja. Mendalam dalam keahlian.
+Konsultan SharePoint & Microsoft 365, Bogor, Indonesia
+ID
+EN
+LinkedIn: Optima Zetta Inovasi ↗
+GitHub: Optima Zetta Inovasi ↗
+pos.opzsi.com ↗
+© 2026 Optima Zetta Inovasi.
+Hak cipta dilindungi.
+Statis sebagai dasar · Terkendali versi · Keamanan dirancang sejak awal
