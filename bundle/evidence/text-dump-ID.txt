@@ -34,7 +34,8 @@ tahun
 Pengalaman SharePoint di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan
 MCP 2014
 Microsoft Certified Professional: Muhamad Fahrurrozi, pendiri dan konsultan utama
-2007 → 2019 / Online
+2007
+2019 / Online
 Migrasi dari SharePoint 2007, 2010, dan 2013 ke Server 2019 atau SharePoint Online, dengan ShareGate dan SPMT
 pos.opzsi.com
 Produk kami sendiri, sudah live. Lihat studi kasus di bawah.
@@ -65,13 +66,13 @@ Yang tidak kami kerjakan
 Audit keamanan tenant secara penuh dan manajemen lisensi Microsoft 365 bukan layanan kami. Kalau Anda butuh itu, kami arahkan ke partner spesialis.
 Cara Kerja
 Empat langkah, ruang lingkup dikunci sebelum pengerjaan.
-Anda selalu tahu tahapnya sampai mana, apa hasil serah terimanya, dan berapa biayanya, sebelum pekerjaan besar dimulai.
+Anda selalu tahu tahapnya sampai mana dan apa hasil serah terimanya, sebelum pekerjaan besar dimulai.
 01
 Diskusi awal
 30 menit, tanpa komitmen. Ceritakan kondisi SharePoint Anda sekarang: versi, masalahnya, dan targetnya.
 02
 Pemetaan dan ruang lingkup tetap
-Kami petakan lingkungan awal, volume data, dan risikonya. Hasilnya ruang lingkup tertulis dengan harga tetap.
+Kami petakan lingkungan awal, volume data, dan risikonya. Hasilnya ruang lingkup tertulis.
 03
 Bukti konsep atau implementasi
 Migrasi dimulai dari batch uji coba kecil yang divalidasi. Aplikasi dimulai dari versi kerja yang bisa dicoba tim Anda, bukan slide.
@@ -80,7 +81,7 @@ Training dan serah terima
 Dokumentasi operasional, training admin, dan serah terima penuh. Sistemnya milik Anda dan tidak terkunci pada kami.
 Studi Kasus
 Satu produk yang live dan bisa Anda cek sendiri.
-Hanya ada satu studi kasus di halaman ini: produk kami sendiri. Ada dua bukti yang bisa Anda periksa langsung, yaitu produknya dan repo publiknya. Angka untuk kasus ini tidak dibuka, jadi tidak kami tulis.
+Hanya ada satu studi kasus di halaman ini: produk kami sendiri. Ada tiga hal yang bisa Anda periksa langsung: produknya, repo publiknya, dan satu pull request terbuka. Angka untuk kasus ini tidak dibuka, jadi tidak kami tulis.
 Optima Zetta Inovasi POS
 Aplikasi kasir cloud yang kami rancang, bangun, dan jalankan sendiri.
 Tujuan
@@ -92,23 +93,26 @@ Keranjang belanja, stok per cabang, pembayaran tunai, QRIS, GoPay, OVO, dan kart
 Stack
 Firebase Firestore · Firebase Hosting
 Bukti
-pos.opzsi.com ↗
+pos.opzsi.com
 Buka aplikasinya dan coba langsung.
 Bukti lain
-github.com/afahru/opzsi ↗
+github.com/afahru/opzsi
 Repo publik berisi profil perusahaan, daftar kapabilitas, dan rincian pengalaman migrasi serta administrasi SharePoint: versi asal, target, dan tools yang dipakai. Riwayat commit situs ini juga ada di sana.
+Bukti lain
+github.com/pnp/sp-dev-fx-webparts/pull/6659
+Pull request terbuka di pnp/sp-dev-fx-webparts atas nama afahru: Add react-copilot-oversharing-readiness sample. Statusnya masih open, belum merged, dan belum ada review manusia. Label Sample validation: Success, 13 commit, 50 file, unit test 43 dari 43 lulus. Diverifikasi live di tenant developer, 11 site ter-index termuat. Versi 1.3.4.0, SPFx 1.24.1.
 Tentang
 Muhamad Fahrurrozi
 PENDIRI · SHAREPOINT ENGINEER · BOGOR
 Saya yang Anda ajak diskusi, saya yang membangun, dan saya yang menyerahkan hasilnya.
 Saya bekerja dengan SharePoint dan Microsoft 365 selama 13 tahun, di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan. Penugasan terakhir saya di Kuala Lumpur. Saya Microsoft Certified Professional sejak 2014.
 Anda bisa mencocokkan klaim 13 tahun dan MCP 2014 lewat dua tautan di bawah. Riwayat kerja ada di LinkedIn, kode dan kontribusi ada di GitHub.
-linkedin.com/in/afahru ↗
-github.com/afahru ↗
+linkedin.com/in/afahru
+github.com/afahru
 FAQ
 Pertanyaan yang biasanya muncul duluan.
 Berapa biayanya?
-Tergantung ruang lingkup. Ruang lingkup dikunci dulu di tahap pemetaan awal, jadi Anda menerima angka tetap sebelum pengerjaan dimulai, bukan tagihan yang membengkak di tengah jalan. Diskusi awal 30 menit dipakai untuk pemetaan awal dan ruang lingkup.
+Tergantung ruang lingkup. Ruang lingkup dikunci dulu di tahap pemetaan awal. Diskusi awal 30 menit dipakai untuk pemetaan awal dan ruang lingkup. Biaya dibahas setelah ruang lingkup jelas.
 SharePoint kami masih versi lama (2010 atau 2013). Masih bisa dibantu?
 Bisa. Versi lama yang kami tangani: SharePoint 2007, 2010, dan 2013. Jalur migrasinya dipetakan saat pemetaan awal: langsung ke SharePoint Online atau bertahap lewat Server 2019, tergantung kondisi farm, volume data, dan kesiapan pengguna.
 Apa yang tidak dikerjakan Optima Zetta Inovasi?
@@ -122,16 +126,16 @@ Mulai dari diskusi 30 menit.
 Ceritakan kondisi SharePoint Anda sekarang: versi berapa, masalahnya apa, targetnya ke mana. Anda bicara langsung dengan yang akan mengerjakannya.
 Diskusi 30 Menit: hello@opzsi.com
 Atau hubungi lewat
-LinkedIn ↗
+LinkedIn
 Optima Zetta Inovasi
 .
 Kecil dengan sengaja. Mendalam dalam keahlian.
 Konsultan SharePoint & Microsoft 365, Bogor, Indonesia
 ID
 EN
-LinkedIn: Optima Zetta Inovasi ↗
-GitHub: Optima Zetta Inovasi ↗
-pos.opzsi.com ↗
+LinkedIn: Optima Zetta Inovasi
+GitHub: Optima Zetta Inovasi
+pos.opzsi.com
 © 2026 Optima Zetta Inovasi.
 Hak cipta dilindungi.
 Statis sebagai dasar · Terkendali versi · Keamanan dirancang sejak awal

@@ -20,12 +20,11 @@ Method: headless Chromium, `file://` page, viewports 1440 and 390. Evidence is t
 `document.fonts.check` after load: true for Inter 400/500/600, Manrope 600/700/800, JetBrains Mono 400/500. Loaded faces: Inter 400/500/600, Manrope 600/700/800, JetBrains Mono 400/500/600. Faces not used on the page (Inter 700, Manrope 400/500, JetBrains Mono 700) stay unloaded, which is expected.
 Requests that left the file origin: 0. No third-party font request.
 
-## Arrow glyphs (open issue, owner decision pending)
-U+2192 in "2007 → 2019 / Online" and U+2197 on external links render as an empty box. Evidence: `font-arrow-2192.png`, `font-arrow-2197.png`, and canvas `measureText` widths for both glyphs equal the missing-glyph width in Manrope, Inter, and JetBrains Mono. The Fontsource latin subset does not contain either glyph. Text was not changed.
+## Arrow glyphs (resolved by owner decision, CSS arrows)
+Before: U+2192 and U+2197 rendered as empty boxes in all three fonts (`font-arrow-2192.png`, `font-arrow-2197.png` are the "before" proof). Fix: the characters are removed from the page and replaced by small arrows drawn in CSS (`.ar`, `.ar-r`), colour #6D8CFF, sized in em so they follow the text size. No image, no emoji, no new font.
+After: 10 CSS arrows (9 external-link arrows, 1 in "2007 to 2019 / Online"). None is zero-width. Platform-font report for the credential line shows only Manrope. Baseline check: every external-link arrow sits on the text baseline (bottom edge minus baseline = 0px). The inline arrow is centred 0.31em above the baseline. Same numbers at 1440 and 390, ID and EN. Screenshots at 2x: `screenshots/arrow-2x-*.png`.
 
-Options for the owner: (a) replace the glyphs with plain text, (b) add a subset that includes U+2192 and U+2197, (c) draw the arrow with CSS. None applied.
-
-## Re-run on the final Stage 3 file (ID mode, both viewports)
+## Re-run on the final file (ID mode, both viewports; repeated after the four owner decisions)
 Platform font painted, 1440 and 390 identical:
 - H1 and H2: Manrope ExtraBold (custom file)
 - Body (hero lead, service text): Inter (custom file); buttons: Inter SemiBold

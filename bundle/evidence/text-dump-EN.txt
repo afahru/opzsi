@@ -34,7 +34,8 @@ years
 SharePoint experience across banking, telecommunications, manufacturing, government, and consulting firms
 MCP 2014
 Microsoft Certified Professional: Muhamad Fahrurrozi, founder and principal consultant
-2007 → 2019 / Online
+2007
+2019 / Online
 Migration from SharePoint 2007, 2010, and 2013 to Server 2019 or SharePoint Online, with ShareGate and SPMT
 pos.opzsi.com
 Our own product, live now. See the case study below.
@@ -65,13 +66,13 @@ What we do not do
 Full tenant security audits and Microsoft 365 license management are not our services. If you need them, we refer you to a specialist partner.
 How We Work
 Four steps, scope locked before build.
-You always know which stage we are in, what the deliverable is, and what it costs, before the heavy work starts.
+You always know which stage we are in and what the deliverable is, before the heavy work starts.
 01
 Intro call
 30 minutes, no commitment. Tell us about your SharePoint today: version, problems, and goals.
 02
 Mapping and fixed scope
-We map the starting environment, data volume, and risks. The output is a written scope with a fixed price.
+We map the starting environment, data volume, and risks. The output is a written scope.
 03
 Proof of concept or implementation
 Migrations start with a small validated pilot batch. Apps start with a working version your team can try, not slides.
@@ -80,7 +81,7 @@ Training and handover
 Operational documentation, admin training, and full handover. The system is yours, not locked to us.
 Case Studies
 One live product you can check for yourself.
-There is only one case study on this page: our own product. Two proofs are open for you to check, the product itself and its public repository. Figures for this case are not disclosed, so none are written here.
+There is only one case study on this page: our own product. Three things are open for you to check: the product itself, its public repository, and one open pull request. Figures for this case are not disclosed, so none are written here.
 Optima Zetta Inovasi POS
 A cloud point-of-sale app we designed, built, and run ourselves.
 Goal
@@ -92,23 +93,26 @@ Cart, per-branch stock, cash, QRIS, GoPay, OVO, and card payments, transaction v
 Stack
 Firebase Firestore · Firebase Hosting
 Proof
-pos.opzsi.com ↗
+pos.opzsi.com
 Open the app and try it directly.
 More proof
-github.com/afahru/opzsi ↗
+github.com/afahru/opzsi
 A public repository with the company profile, the capability list, and details of SharePoint migration and administration experience: source versions, targets, and tools used. The commit history of this site is there too.
+More proof
+github.com/pnp/sp-dev-fx-webparts/pull/6659
+Open pull request in pnp/sp-dev-fx-webparts by afahru: Add react-copilot-oversharing-readiness sample. It is still open, not merged, and has no human review yet. Label Sample validation: Success, 13 commits, 50 files, unit tests 43 of 43 passed. Verified live in a developer tenant, where 11 indexed sites loaded. Version 1.3.4.0, SPFx 1.24.1.
 About
 Muhamad Fahrurrozi
 FOUNDER · SHAREPOINT ENGINEER · BOGOR
 I am the person you talk to, the one who builds it, and the one who hands it over.
 I have worked with SharePoint and Microsoft 365 for 13 years, across banking, telecommunications, manufacturing, government, and consulting firms. My most recent assignment was in Kuala Lumpur. I have been a Microsoft Certified Professional since 2014.
 You can check the 13 years and the 2014 MCP claim through the two links below. Work history is on LinkedIn. Code and contributions are on GitHub.
-linkedin.com/in/afahru ↗
-github.com/afahru ↗
+linkedin.com/in/afahru
+github.com/afahru
 FAQ
 The questions that usually come first.
 What does it cost?
-It depends on scope. Scope is locked in the initial mapping stage, so you get a fixed figure before work starts, not an invoice that grows halfway through. The 30-minute intro call is used for initial mapping and scope.
+It depends on scope. Scope is locked first, in the initial mapping stage. The 30-minute intro call is used for initial mapping and scope. Cost is discussed after scope is clear.
 Our SharePoint is an older version (2010 or 2013). Can you still help?
 Yes. The older versions we handle are SharePoint 2007, 2010, and 2013. The migration path is mapped in the initial mapping stage: straight to SharePoint Online, or in stages via Server 2019, depending on the farm's condition, data volume, and user readiness.
 What does Optima Zetta Inovasi not do?
@@ -122,16 +126,16 @@ Start with a 30-minute call.
 Tell us about your SharePoint today: which version, what the problem is, where you want it to go. You talk directly to the person who will do the work.
 Book a 30-Minute Call: hello@opzsi.com
 Or reach out via
-LinkedIn ↗
+LinkedIn
 Optima Zetta Inovasi
 .
 Small by design. Deep by expertise.
 SharePoint & Microsoft 365 Consultant, Bogor, Indonesia
 ID
 EN
-LinkedIn: Optima Zetta Inovasi ↗
-GitHub: Optima Zetta Inovasi ↗
-pos.opzsi.com ↗
+LinkedIn: Optima Zetta Inovasi
+GitHub: Optima Zetta Inovasi
+pos.opzsi.com
 © 2026 Optima Zetta Inovasi.
 All rights reserved.
 Static first · Version controlled · Security by design

@@ -1,80 +1,81 @@
 # Stage 6 report: Optima Zetta Inovasi, polish of mockup v9
 
-Branch `polish/berkelas-v10`. Deliverable: `bundle/final/index.html` plus `bundle/final/assets/fonts/` (13 woff2). Baseline kept at `bundle/baseline/mockup-opzsi-com.html`.
+Branch `polish/berkelas-v10`. Deliverable: `bundle/final/index.html` plus `bundle/final/assets/fonts/` (13 woff2). Baseline kept at `bundle/baseline/mockup-opzsi-com.html`. Not pushed, not deployed.
 
-Status: **verified with open blockers.** Nothing here is a 9.5 claim.
+Status: **verified, with the open items listed below.** Scores are my estimates. Muse scores independently.
+
+## Owner decisions applied in this round
+1. **Arrows:** the broken characters U+2192 and U+2197 are gone. Ten small arrows are drawn in CSS (`.ar`, `.ar-r`): 9 on external links and 1 in "2007 to 2019 / Online". Colour #6D8CFF, sized in em, no image, no emoji, no new font.
+2. **Second proof:** one "Bukti lain" row added in Case Studies for PR 6659, same pattern as the repo row. One new key `case1_proof3` in both languages. The section intro now says one case study and three things to check (product, repo, one open pull request).
+3. **Fixed-price promise removed.** FAQ cost answer rewritten (below). Two consequential edits so the page does not contradict itself: step 2 text lost "dengan harga tetap" / "with a fixed price", and the How We Work intro lost "dan berapa biayanya" / "and what it costs". The step name "Pemetaan dan ruang lingkup tetap" / "Mapping and fixed scope" is unchanged, as instructed. "No free call" stays in force.
+4. **"Tanpa komitmen" / "No commitment"** kept in the hero note and in step 1, unchanged.
+
+### New FAQ cost answer
+- ID: "Tergantung ruang lingkup. Ruang lingkup dikunci dulu di tahap pemetaan awal. Diskusi awal 30 menit dipakai untuk pemetaan awal dan ruang lingkup. Biaya dibahas setelah ruang lingkup jelas."
+- EN: "It depends on scope. Scope is locked first, in the initial mapping stage. The 30-minute intro call is used for initial mapping and scope. Cost is discussed after scope is clear."
+
+### PR 6659 line, as shown
+- ID: "Pull request terbuka di pnp/sp-dev-fx-webparts atas nama afahru: Add react-copilot-oversharing-readiness sample. Statusnya masih open, belum merged, dan belum ada review manusia. Label Sample validation: Success, 13 commit, 50 file, unit test 43 dari 43 lulus. Diverifikasi live di tenant developer, 11 site ter-index termuat. Versi 1.3.4.0, SPFx 1.24.1."
+- EN: "Open pull request in pnp/sp-dev-fx-webparts by afahru: Add react-copilot-oversharing-readiness sample. It is still open, not merged, and has no human review yet. Label Sample validation: Success, 13 commits, 50 files, unit tests 43 of 43 passed. Verified live in a developer tenant, where 11 indexed sites loaded. Version 1.3.4.0, SPFx 1.24.1."
+- Link: `https://github.com/pnp/sp-dev-fx-webparts/pull/6659`.
+- Checked against GitHub today through the REST API (`evidence/pr-6659-check.txt`): state open, merged false, draft false, 13 commits, 50 files, label "Sample validation: Success", 0 reviews, 0 review comments, comments only from `github-actions[bot]`. The 43/43 tests, the 11 sites, version 1.3.4.0 and SPFx 1.24.1 come from the PR description. The wording says "11 indexed sites loaded" because that is what the description states. "Belum ada review manusia" is true as of this check and will go stale if a reviewer comments. Re-check before deploy.
 
 ## Evidence in the bundle
 | Item | File |
 | --- | --- |
 | Full-page ID, 1440 and 390 | `evidence/screenshots/id-1440-full.png`, `id-390-full.png` |
-| Full-page EN via header click, 1440 and 390 | `en-1440-full.png`, `en-390-full.png` |
-| Full-page EN via footer click, 1440 and 390 | `en-1440-full-via-footer.png`, `en-390-full-via-footer.png` |
-| ID after returning from EN, 1440 and 390 | `id-1440-after-return.png`, `id-390-after-return.png` |
-| Text dumps (regenerated after the free-call change) | `evidence/text-dump-ID.txt`, `evidence/text-dump-EN.txt` |
-| Dump comparisons and word scans (re-run after the change) | `evidence/stage5-comparisons.md` |
+| Full-page EN via header, 1440 and 390 | `en-1440-full.png`, `en-390-full.png` |
+| Full-page EN via footer, 1440 and 390 | `en-1440-full-via-footer.png`, `en-390-full-via-footer.png` |
+| ID after returning from EN | `id-1440-after-return.png`, `id-390-after-return.png` |
+| Arrow close-ups at 2x, ID and EN | `arrow-2x-*.png` |
+| Text dumps | `evidence/text-dump-ID.txt`, `evidence/text-dump-EN.txt` |
+| Comparisons and word scans | `evidence/stage5-comparisons.md` |
 | getBoundingClientRect table | `evidence/bbox-table.md` |
-| Fonts | `evidence/font-verification.md`, `font-files-verification.txt`, `font-fetch-summary.txt` |
-| Arrow glyph proof | `evidence/font-arrow-2192.png`, `font-arrow-2197.png` |
+| Fonts and arrows | `evidence/font-verification.md`, `font-files-verification.txt`, `font-fetch-summary.txt` |
+| PR 6659 live check | `evidence/pr-6659-check.txt` |
 | Link status | `evidence/link-status.txt` |
-| Audits | `evidence/stage1-audit-report.md`, `stage4-audit.txt` |
 
-## Owner decision applied: no free call
-Owner said the 30-minute call is not free. "Gratis" is removed from all copy.
-- Only place it appeared: the FAQ cost answer, ID `a1` and EN `a1`. The question text "Berapa biayanya? / What does it cost?" is unchanged because it does not claim the call is free.
-- ID answer now ends: "Diskusi awal 30 menit dipakai untuk pemetaan awal dan ruang lingkup."
-- EN answer now ends: "The 30-minute intro call is used for initial mapping and scope."
-- No price, no fee, and no statement about when cost is discussed was added.
-- Search result after the change: `gratis` 0 in source and ID dump. `free`, `no cost`, `no charge`, `complimentary`, `tanpa biaya`, `bebas biaya`, `cuma-cuma` 0 in source and EN dump.
-- Left as is on purpose: "Tanpa komitmen" / "No commitment" in the hero note and in step 1 ("30 menit, tanpa komitmen"). It says the call carries no obligation, not that it costs nothing. Owner may want it reworded, so it is listed under open items.
-- Re-run after the change: dictionary audit (91 and 91 keys, 0 missing, 0 orphan), EN header vs footer equality at 1440 and 390, ID return equality at both viewports, em dash, en dash, `OPZSI`, images. All pass. Screenshots in `evidence/screenshots/` were regenerated from the new file. Geometry table is unchanged because the FAQ is collapsed by default.
-
-## What was verified
-- EN via header equals EN via footer, text identical, at 1440 and at 390. EN text is identical at both viewports.
-- ID after returning through the header or the footer equals the first ID load, at both viewports.
-- Dictionaries: 91 keys each, 0 missing, 0 orphan. Default HTML equals the ID dictionary.
-- Em dash 0, en dash 0, `OPZSI` in visible text 0, images 0 (CSS `url()` is only the 13 font files).
-- EN dump has 0 Indonesian words from the scan list. ID dump has 0 `discovery`, 0 `pilot batch`. The one `pilot` hit is inside "Copilot".
-- Geometry: header 1440 x 79 and 390 x 133. Header CTA 162.97 x 49.92 (ID) and 201.38 x 49.92 (EN) at 1440, 138.86 x 47.44 (ID) and 173.3 x 47.44 (EN) at 390. All four language buttons are 52 x 44 in both languages at both viewports.
-- Every link, button, and summary is at least 44px high at 1440, 900, 560, 390, and 360, in ID and EN. No horizontal overflow at any of them.
-- Fonts painted: H1 and H2 Manrope ExtraBold, body Inter, mono labels JetBrains Mono, both viewports, from local files. No third-party request.
-- Screenshots read as images at 1440 and 390 in both languages. No clipped text, no covered label, no overflow, the CTA is visible in the mobile header. Visible defects: the two arrow glyphs below.
+## What was verified (final file)
+- Language switching: EN via header equals EN via footer, text identical, at 1440 and 390. ID after returning through the header or footer equals the first ID load, at both. ID and EN text are identical across 1440 and 390. Each run logged the active language after every click.
+- Dictionaries: 92 keys each, 0 missing, 0 orphan. Default HTML equals the ID dictionary.
+- Scans: em dash 0, en dash 0, `OPZSI` in visible text 0, img/svg/picture/video/canvas 0, `url(` only for the 13 fonts, U+2192 and U+2197 in source 0, `gratis` 0, `free`/`no cost`/`tanpa biaya` and equivalents 0, "angka tetap", "harga tetap", "fixed figure", "fixed price" 0, `discovery` and `pilot batch` in ID 0, third-party font or script 0. Locked terms present: "pemetaan awal" 2, "batch uji coba" 2.
+- Geometry (`bbox-table.md`): header 1440 x 79 and 390 x 133. Header CTA 162.97 x 49.92 (ID) and 201.38 x 49.92 (EN) at 1440; 138.86 x 47.44 (ID) and 173.3 x 47.44 (EN) at 390. Four language buttons 52 x 44 in both languages at both viewports. Every link, button and summary is at least 44px high at 1440, 900, 560, 390 and 360 in ID and EN. No horizontal overflow.
+- Fonts painted: H1 and H2 Manrope ExtraBold, body Inter, mono labels JetBrains Mono, both viewports, local files only, 0 third-party requests.
+- Arrows: 10 CSS arrows, none zero-width. The 9 link arrows sit on the text baseline (0px offset); the inline arrow is 0.31em above baseline. Checked at 1440 and 390, ID and EN, and on 2x screenshots. No empty boxes remain.
+- Screenshots read as images at both viewports and in both languages (hero, credentials, case study with the PR row, FAQ, contact, footer): no clipped text, no covered label, no overflow, CTA visible in the mobile header. One spacing defect found on mobile (long PR link wrapped onto the label) and fixed.
+- Process note: the browser page is shared, so tool calls fired in one batch can interleave. Evidence was therefore captured one call at a time, and each dump was checked for the expected language and viewport before use. Two dumps that failed that check were discarded and re-taken.
 
 ## What was not verified
-- `pos.opzsi.com`, `github.com/afahru/opzsi`, and the other external URLs: HTTP status not obtainable. The sandbox blocks direct HTTP (curl exit 7, tunnel 403). The only positive result is `git ls-remote https://github.com/afahru/opzsi.git HEAD`, which returned commit `6d771b4`. That proves the repo exists. It is not an HTTP 200 and says nothing about `pos.opzsi.com`.
-- `github.com/opzsi` and `linkedin.com/company/opzsi` come from the repo's `index.html`. Not checked live.
-- Real mouse hover and keyboard focus visuals were checked by computed style and a Tab press only, not by screenshot.
+- `pos.opzsi.com` and the GitHub, LinkedIn and company URLs: no HTTP status. Direct HTTP is blocked here (`link-status.txt`). `git ls-remote` on `afahru/opzsi` returns commit `6d771b4`, and the PR was read through the GitHub REST API. Neither is an HTTP 200 for the live product.
+- The POS scope list was confirmed by Muse from the POS README, not by opening the live app.
+- Hover and focus look were checked by computed style and a Tab press, not in a recorded screenshot.
 
-## Change report per section
-- **Header:** Logo, nav links, and CTA are 44px or more. Added a skip link. Header holds ID/EN buttons at 52 x 44.
-- **Hero:** Headings use balanced wrapping, so the locked H1 breaks as "Engineering systems. / Enabling outcomes." Note text raised to 14.5px. Copy otherwise unchanged and locked.
-- **Credentials:** "13 tahun" no longer splits over two lines. 24px column gap on tablet and mobile. Text raised to 14.5px. Migration cell now states the sourced versions. Product cell says "sudah live", not "dipakai dalam produksi".
-- **Services:** Stack row pinned to the bottom of each card. Copy moved to plain Indonesian where English terms were not needed. Intro sentence no longer promises a "starting environment" row. The "not done" block is shorter.
-- **How We Work:** Titles and text align across the four steps (subgrid). Step names follow the brief. EN uses "Mapping and fixed scope".
-- **Case study:** Status chip removed. Proof links are 44px targets, with the description on its own line. Rows align on baseline. The "Waktu" row and the closing "Kenapa ini penting" line are removed because no source backs them. User and goal lines no longer claim usage or "any device".
-- **About:** First person, shorter. Removed the unsourced "no sales team" line and the repeated motto.
-- **FAQ:** Padding fixed so two-line questions do not touch the rules. Heading to list spacing fixed. Copy tightened.
-- **Contact:** Label and small link now use the same style as other sections. LinkedIn link is a 44px target.
-- **Footer:** Links are 44px targets. On mobile the links stack in one column.
-- **System-wide:** Section labels were grey and 16px inside `.sec-head` because of a CSS specificity clash. They are now one accent label style everywhere. Visible 2px accent focus ring for keyboard. Fonts self-hosted from `assets/fonts`, Google link removed.
+## Change report per section (all rounds)
+- **Header:** 44px targets, skip link, ID/EN buttons 52 x 44.
+- **Hero:** balanced H1 wrap, copy locked. "Tanpa komitmen" kept.
+- **Credentials:** "13 tahun" fixed, sourced migration cell, CSS arrow in "2007 to 2019 / Online".
+- **Services:** stack rows pinned to card bottom, plain Indonesian, no promised starting-environment row.
+- **How We Work:** aligned steps, brief step names. Step 2 and the intro no longer mention price or cost.
+- **Case study:** chip, "Waktu" row and closing line removed earlier. Intro now names three checks. Rows align on baseline. New PR row. Link spacing fixed for wrapped links.
+- **About:** first person, shorter.
+- **FAQ:** cost answer rewritten, no free-call and no fixed-price claim.
+- **Contact and footer:** 44px targets, mobile footer stacked, CSS arrows.
+- **System-wide:** one label style, visible focus ring, self-hosted fonts, no third-party request.
 
-## Open blockers
-1. **Arrow glyphs U+2192 and U+2197 render as empty boxes.** In "2007 → 2019 / Online" and on every external-link arrow (9 places in total: 8 of U+2197, 1 of U+2192). Fontsource latin files lack both. Owner decides: plain text, a subset that includes them, or an arrow drawn in CSS. Not changed.
-2. **CONTENT 9.5:** only two public proofs and the second is the same repo. The candidate PR 6659 in `pnp/sp-dev-fx-webparts` is not added, since the owner has not approved it. If added later it must say: PR open, not merged, no human review yet. No result numbers, client names, testimonials, or founder photo exist.
-3. **Free call:** resolved. Owner said there is no free call, so the claim is removed (see above). Still open: whether "Tanpa komitmen" / "No commitment" on the hero note and step 1 is acceptable wording.
-4. **Starting-environment row** exists only for migration and SharePoint Server administration. Intranet and Power Platform cards have no sourced start state, so none was invented.
-5. **Link status** for `pos.opzsi.com` and the GitHub and LinkedIn URLs is not verified from this sandbox.
-6. **POS scope list** was confirmed by Muse from the Opzsi POS README, not by opening the live app.
-7. **Owner confirmation wanted:** "harga tetap" / "fixed price" / "angka tetap" (appears in How We Work step 2 and in the FAQ cost answer), unchanged in this round. Also the remark that the repo history of this site is public.
-8. **Not deployed.** No Firebase action, no push, no PR.
+## Open items
+1. Live status of `pos.opzsi.com`, `github.com/afahru/opzsi` and the other external URLs, to be checked outside this sandbox.
+2. Re-check PR 6659 on the day of deploy: the "no human review yet" line and the open and not-merged status must still be true.
+3. Starting-environment row exists only for migration and SharePoint Server administration. Intranet and Power Platform have no sourced start state.
+4. Still no project result numbers, client names, testimonials or founder photo. None were invented.
+5. Not pushed, not deployed.
 
 ## Estimated scores (mine, not Muse's)
 | Dimension | Estimate | Reason and evidence |
 | --- | ---: | --- |
-| ART | 9.0 | Real fonts verified live, rhythm and alignment fixed, screenshots checked. Nine visible empty-box arrows (`font-arrow-*.png`) stop 9.5. |
-| CONTENT | 8.5 | Same two proofs as v9, and one is the repo itself. Unsourced lines were removed, which raises honesty but not proof count. 9.5 needs owner decisions in blockers 2 and 3. |
-| BAHASA | 9.0 | ID and EN complete in all sections, footer and architecture line included, with render and text evidence. Indonesian copy still keeps common loanwords (live, stack, tools, repo, commit, patch, backup, void, training). An Indonesian-speaker pass by Muse is needed before 9.5. |
-| NON AI SLOP | 9.2 | 0 em and en dashes, performative lines removed, the unapproved free-call claim removed, comparisons and word scans re-run. Remaining risk: the fixed-price promise is not yet owner-confirmed. |
-| STRUKTUR | 9.2 | Nav order correct, How We Work before Case Studies, one CTA label, all targets measured at 44px or more at five widths in both languages, language buttons 52 x 44. Not 9.5 because the mobile header is two rows (133px) and live link status is not proven. |
+| ART | 9.3 | Real fonts verified live at both viewports. Section rhythm, step and spec alignment fixed. The nine empty-box arrows are gone, replaced by baseline-aligned CSS arrows (`arrow-2x-*.png`, offsets in `font-verification.md`). Not higher: the mobile header is two rows (133px), and the CSS arrows are a drawn stand-in, not the font's own glyph. |
+| CONTENT | 9.0 | Three checkable public items now: live product, public repo, and PR 6659, whose status was read live from GitHub and worded as open, not merged, no human review. Unsourced lines were removed earlier. Not 9.5: no result numbers or client names exist, the PR is not merged, and live status of `pos.opzsi.com` could not be checked from here. |
+| BAHASA | 9.0 | ID and EN complete in every section with render and text evidence at both viewports. Locked terms present. Indonesian copy still keeps common loanwords (live, stack, repo, commit, backup, void, training, tenant, site). An Indonesian-speaker pass by Muse is needed for 9.5. |
+| NON AI SLOP | 9.3 | 0 em and en dashes, free-call claim and fixed-price promise removed, performative lines removed earlier, word scans re-run. Remaining risk: "Kami lebih memilih menolak pekerjaan di luar keahlian" in the FAQ is a principle, not a checkable fact. |
+| STRUKTUR | 9.2 | Nav order correct, How We Work before Case Studies, one CTA label, all targets measured at 44px or more at five widths in both languages, language buttons 52 x 44. Not higher: two-row mobile header and no live status for external links. |
 
-All five dimensions are at or above the 8.5 gate on my estimate. None is claimed at 9.5. Muse re-scores independently.
+All five estimates are above the 8.5 gate. None is claimed at 9.5.
