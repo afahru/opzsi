@@ -49,7 +49,7 @@ Status: **verified with open blockers.** Nothing here is a 9.5 claim.
 - **System-wide:** Section labels were grey and 16px inside `.sec-head` because of a CSS specificity clash. They are now one accent label style everywhere. Visible 2px accent focus ring for keyboard. Fonts self-hosted from `assets/fonts`, Google link removed.
 
 ## Open blockers
-1. **Arrow glyphs U+2192 and U+2197 render as empty boxes.** In "2007 → 2019 / Online" and on every external-link arrow (about 8 places). Fontsource latin files lack both. Owner decides: plain text, a subset that includes them, or an arrow drawn in CSS. Not changed.
+1. **Arrow glyphs U+2192 and U+2197 render as empty boxes.** In "2007 → 2019 / Online" and on every external-link arrow (9 places in total: 8 of U+2197, 1 of U+2192). Fontsource latin files lack both. Owner decides: plain text, a subset that includes them, or an arrow drawn in CSS. Not changed.
 2. **CONTENT 9.5:** only two public proofs and the second is the same repo. The candidate PR 6659 in `pnp/sp-dev-fx-webparts` is not added, since the owner has not approved it. If added later it must say: PR open, not merged, no human review yet. No result numbers, client names, testimonials, or founder photo exist.
 3. **"gratis" for the 30-minute call** appears in the ID FAQ ("gratis dan tanpa komitmen") and in the EN FAQ ("free"). It is v9 wording and not approved as fact. Pending owner decision.
 4. **Starting-environment row** exists only for migration and SharePoint Server administration. Intranet and Power Platform cards have no sourced start state, so none was invented.
@@ -61,7 +61,7 @@ Status: **verified with open blockers.** Nothing here is a 9.5 claim.
 ## Estimated scores (mine, not Muse's)
 | Dimension | Estimate | Reason and evidence |
 | --- | ---: | --- |
-| ART | 9.0 | Real fonts verified live, rhythm and alignment fixed, screenshots checked. Eight visible empty-box arrows (`font-arrow-*.png`) stop 9.5. |
+| ART | 9.0 | Real fonts verified live, rhythm and alignment fixed, screenshots checked. Nine visible empty-box arrows (`font-arrow-*.png`) stop 9.5. |
 | CONTENT | 8.5 | Same two proofs as v9, and one is the repo itself. Unsourced lines were removed, which raises honesty but not proof count. 9.5 needs owner decisions in blockers 2 and 3. |
 | BAHASA | 9.0 | ID and EN complete in all sections, footer and architecture line included, with render and text evidence. Indonesian copy still keeps common loanwords (live, stack, tools, repo, commit, patch, backup, void, training). An Indonesian-speaker pass by Muse is needed before 9.5. |
 | NON AI SLOP | 9.0 | 0 em and en dashes, performative lines removed, comparisons scanned. Remaining risk: promises not yet owner-confirmed (gratis, harga tetap). |
