@@ -1,0 +1,14 @@
+file: final/index.html
+ID keys: 94, EN keys: 94, distinct data-i18n used in HTML: 94
+Missing in EN (in ID): []
+Missing in ID (in EN): []
+Used in HTML, missing in ID: []
+Used in HTML, missing in EN: []
+Orphan dict keys (not used in HTML): []
+em dash count: 0
+en dash count: 0
+OPZSI (case-sens) outside hrefs: 0
+opzsi lowercase in visible text (non-url): []
+<img/svg/picture/video/canvas/url( : {"img":0,"svg":0,"picture":0,"cssurl":0}
+Text nodes without data-i18n (candidate hardcoded):
+  strong: Optima Zetta Inovasi
