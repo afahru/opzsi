@@ -1,0 +1,3 @@
+jsdelivr curl, all 13 URLs: http=000, curl exit 7, CONNECT tunnel failed, response 403 (proxy blocks cdn.jsdelivr.net). Per-URL lines: font-fetch-results.txt
+git over https to github.com: works (ls-remote google/fonts OK, clone rsms/inter OK, sparse clone google/fonts OK, sparse clone fontsource/font-files OK, used).
+npm registry 403, PyPI no matching distribution, fonts.googleapis.com blocked in browser and curl.

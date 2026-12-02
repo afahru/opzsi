@@ -1,0 +1,13 @@
+https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-400-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-500-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-600-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-700-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/latin-400-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/latin-500-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/latin-600-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/latin-700-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/manrope@latest/latin-800-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-400-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-500-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-600-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403
+https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-700-normal.woff2 | http=000 | curl_exit=7 | curl: (7) CONNECT tunnel failed, response 403

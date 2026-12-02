@@ -1,0 +1,17 @@
+Source: https://github.com/fontsource/font-files (sparse clone, depth 1), commit 5a72889057f592bb0659629e38337359f94d53b2
+License: OFL (Inter, Manrope, JetBrains Mono)
+
+file                          bytes magic  sha256
+inter-400.woff2               23664 wOF2   8909904ab6c872eb
+inter-500.woff2               24272 wOF2   f3779f1efccc4bdc
+inter-600.woff2               24452 wOF2   f9a06e79cd3a2a20
+inter-700.woff2               24356 wOF2   6f56409fd3d64bb8
+jetbrains-mono-400.woff2      21168 wOF2   14425ba9c695763c
+jetbrains-mono-500.woff2      21832 wOF2   cb182feeed4d798f
+jetbrains-mono-600.woff2      21860 wOF2   400c6bfda18d5d14
+jetbrains-mono-700.woff2      21908 wOF2   d0d4e818808f2a0b
+manrope-400.woff2             14108 wOF2   849290ef12a2eeb9
+manrope-500.woff2             14044 wOF2   19874318747181a6
+manrope-600.woff2             14172 wOF2   f7ac6258da20ab75
+manrope-700.woff2             14212 wOF2   d2a12c85a831e4b5
+manrope-800.woff2             13648 wOF2   74c161dbcbce7c35
