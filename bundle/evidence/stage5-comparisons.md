@@ -1,54 +1,37 @@
-# Stage 5 comparisons
-EN via header 1440 == EN via footer 1440: true
-EN via header 390 == EN via footer 390: true
-EN 1440 == EN 390 (text): true
-ID 1440 initial == ID after return via header: true
-ID 1440 initial == ID after return via footer: true
-ID 390 initial == ID after return via header: true
-ID 390 initial == ID after return via footer: true
-ID 1440 == ID 390 (text): true
+# Scans after removing the free-call claim (2026-12-02T13:47:07Z)
 
-## ID dump scans
-em dash: 0, en dash: 0, OPZSI (uppercase): 0, emoji-range chars: 0
+Source file: final/index.html. Dumps: evidence/text-dump-ID.txt, evidence/text-dump-EN.txt (rendered text after real clicks).
 
-## EN dump scans
-em dash: 0, en dash: 0, OPZSI (uppercase): 0, emoji-range chars: 0
+## State comparisons (run in browser, text equality, both viewports)
+- EN via header == EN via footer: true at 1440, true at 390
+- ID initial == ID after return via header: true at 1440 and 390
+- ID initial == ID after return via footer: true at 1440 and 390
+- ID text 1440 == 390: true. EN text 1440 == 390: true
+- Geometry table (bbox-table.md) is unchanged: only FAQ answer text changed, FAQ is collapsed by default.
 
-## ID leftovers (English words in ID dump)
-discovery: 0
-pilot batch: 0
-pilot: 1
-handover: 0
-intro call: 0
-fixed scope: 0
-proof of concept: 0
-What we: 0
-Book a: 0
-See the: 0
-We : 0
+## Counts (0 expected)
+em dash in source: 0, in ID dump: 0, in EN dump: 0
+en dash in source: 0, in ID dump: 0, in EN dump: 0
+OPZSI uppercase in ID dump: 0, in EN dump: 0
+<img/<svg/<picture in source: 0
+gratis (any case) in source: 0, ID dump: 0
+free, no cost, no charge, complimentary, tanpa biaya, bebas biaya, cuma-cuma in source: 0, EN dump: 0
+discovery / pilot batch in ID dump: 0
 
-## EN leftovers (Indonesian words in EN dump)
-yang: 0
-dan: 0
-untuk: 0
-dengan: 0
-kami: 0
-Anda: 0
-tidak: 0
-bisa: 0
-sekarang: 0
-atau: 0
-Layanan: 0
-Kontak: 0
-Tentang: 0
-Hak cipta: 0
-Lewati: 0
-pemetaan: 0
-batch uji coba: 0
-Diskusi: 0
+## Dictionary audit
+ID keys: 91, EN keys: 91, distinct data-i18n used in HTML: 91
+Missing in EN (in ID): []
+Missing in ID (in EN): []
+Used in HTML, missing in ID: []
+Used in HTML, missing in EN: []
+Orphan dict keys (not used in HTML): []
 
-## EN british spelling candidates
-["expertise","Enterprise","Our","our","Four","your","your","our","Our","our","expertise","your","expertise"]
+## Remaining wording near the call (not a free claim)
+evidence/text-dump-ID.txt:23:Tanpa komitmen. Kalau kami bukan pihak yang tepat, kami akan bilang terus terang.
+evidence/text-dump-ID.txt:71:30 menit, tanpa komitmen. Ceritakan kondisi SharePoint Anda sekarang: versi, masalahnya, dan targetnya.
+evidence/text-dump-EN.txt:23:No commitment. If we are not the right fit, we will tell you straight.
+evidence/text-dump-EN.txt:71:30 minutes, no commitment. Tell us about your SharePoint today: version, problems, and goals.
 
-## Lines identical in ID and EN (allowed: names, tools, locked tagline)
-Optima Zetta Inovasi || . || FAQ || ID || EN || OPTIMA ZETTA INOVASI · || BOGOR, INDONESIA || Engineering systems. Enabling outcomes. || Power Platform || 13 || MCP 2014 || 2007 → 2019 / Online || pos.opzsi.com || /01 || Stack || ShareGate · SPMT · PnP PowerShell · Microsoft Graph || /02 || SharePoint Online · SPFx · pnpjs · Entra ID · Microsoft Teams || /03 || Power Apps · Power Automate · Power BI · Dataverse || /04 || SharePoint Server 2013/2019 · SSRS · PnP PowerShell || 01 || 02 || 03 || 04 || Optima Zetta Inovasi POS || Firebase Firestore · Firebase Hosting || pos.opzsi.com ↗ || github.com/afahru/opzsi ↗ || Muhamad Fahrurrozi || linkedin.com/in/afahru ↗ || github.com/afahru ↗ || LinkedIn ↗ || LinkedIn: Optima Zetta Inovasi ↗ || GitHub: Optima Zetta Inovasi ↗ || © 2026 Optima Zetta Inovasi.
+## FAQ cost answer now
+evidence/text-dump-ID.txt:111:Tergantung ruang lingkup. Ruang lingkup dikunci dulu di tahap pemetaan awal, jadi Anda menerima angka tetap sebelum pengerjaan dimulai, bukan tagihan yang membengkak di tengah jalan. Diskusi awal 30 menit dipakai untuk pemetaan awal dan ruang lingkup.
+evidence/text-dump-EN.txt:111:It depends on scope. Scope is locked in the initial mapping stage, so you get a fixed figure before work starts, not an invoice that grows halfway through. The 30-minute intro call is used for initial mapping and scope.

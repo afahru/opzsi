@@ -108,7 +108,7 @@ github.com/afahru ↗
 FAQ
 The questions that usually come first.
 What does it cost?
-It depends on scope. Scope is locked in the initial mapping stage, so you get a fixed figure before work starts, not an invoice that grows halfway through. The 30-minute intro call is free and has no commitment.
+It depends on scope. Scope is locked in the initial mapping stage, so you get a fixed figure before work starts, not an invoice that grows halfway through. The 30-minute intro call is used for initial mapping and scope.
 Our SharePoint is an older version (2010 or 2013). Can you still help?
 Yes. The older versions we handle are SharePoint 2007, 2010, and 2013. The migration path is mapped in the initial mapping stage: straight to SharePoint Online, or in stages via Server 2019, depending on the farm's condition, data volume, and user readiness.
 What does Optima Zetta Inovasi not do?

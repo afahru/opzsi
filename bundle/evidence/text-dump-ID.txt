@@ -108,7 +108,7 @@ github.com/afahru ↗
 FAQ
 Pertanyaan yang biasanya muncul duluan.
 Berapa biayanya?
-Tergantung ruang lingkup. Ruang lingkup dikunci dulu di tahap pemetaan awal, jadi Anda menerima angka tetap sebelum pengerjaan dimulai, bukan tagihan yang membengkak di tengah jalan. Diskusi awal 30 menit gratis dan tanpa komitmen.
+Tergantung ruang lingkup. Ruang lingkup dikunci dulu di tahap pemetaan awal, jadi Anda menerima angka tetap sebelum pengerjaan dimulai, bukan tagihan yang membengkak di tengah jalan. Diskusi awal 30 menit dipakai untuk pemetaan awal dan ruang lingkup.
 SharePoint kami masih versi lama (2010 atau 2013). Masih bisa dibantu?
 Bisa. Versi lama yang kami tangani: SharePoint 2007, 2010, dan 2013. Jalur migrasinya dipetakan saat pemetaan awal: langsung ke SharePoint Online atau bertahap lewat Server 2019, tergantung kondisi farm, volume data, dan kesiapan pengguna.
 Apa yang tidak dikerjakan Optima Zetta Inovasi?

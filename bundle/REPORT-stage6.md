@@ -11,13 +11,23 @@ Status: **verified with open blockers.** Nothing here is a 9.5 claim.
 | Full-page EN via header click, 1440 and 390 | `en-1440-full.png`, `en-390-full.png` |
 | Full-page EN via footer click, 1440 and 390 | `en-1440-full-via-footer.png`, `en-390-full-via-footer.png` |
 | ID after returning from EN, 1440 and 390 | `id-1440-after-return.png`, `id-390-after-return.png` |
-| Text dumps | `evidence/text-dump-ID.txt`, `evidence/text-dump-EN.txt`; every click path in `evidence/text/` |
-| Dump comparisons and word scans | `evidence/stage5-comparisons.md` |
+| Text dumps (regenerated after the free-call change) | `evidence/text-dump-ID.txt`, `evidence/text-dump-EN.txt` |
+| Dump comparisons and word scans (re-run after the change) | `evidence/stage5-comparisons.md` |
 | getBoundingClientRect table | `evidence/bbox-table.md` |
 | Fonts | `evidence/font-verification.md`, `font-files-verification.txt`, `font-fetch-summary.txt` |
 | Arrow glyph proof | `evidence/font-arrow-2192.png`, `font-arrow-2197.png` |
 | Link status | `evidence/link-status.txt` |
 | Audits | `evidence/stage1-audit-report.md`, `stage4-audit.txt` |
+
+## Owner decision applied: no free call
+Owner said the 30-minute call is not free. "Gratis" is removed from all copy.
+- Only place it appeared: the FAQ cost answer, ID `a1` and EN `a1`. The question text "Berapa biayanya? / What does it cost?" is unchanged because it does not claim the call is free.
+- ID answer now ends: "Diskusi awal 30 menit dipakai untuk pemetaan awal dan ruang lingkup."
+- EN answer now ends: "The 30-minute intro call is used for initial mapping and scope."
+- No price, no fee, and no statement about when cost is discussed was added.
+- Search result after the change: `gratis` 0 in source and ID dump. `free`, `no cost`, `no charge`, `complimentary`, `tanpa biaya`, `bebas biaya`, `cuma-cuma` 0 in source and EN dump.
+- Left as is on purpose: "Tanpa komitmen" / "No commitment" in the hero note and in step 1 ("30 menit, tanpa komitmen"). It says the call carries no obligation, not that it costs nothing. Owner may want it reworded, so it is listed under open items.
+- Re-run after the change: dictionary audit (91 and 91 keys, 0 missing, 0 orphan), EN header vs footer equality at 1440 and 390, ID return equality at both viewports, em dash, en dash, `OPZSI`, images. All pass. Screenshots in `evidence/screenshots/` were regenerated from the new file. Geometry table is unchanged because the FAQ is collapsed by default.
 
 ## What was verified
 - EN via header equals EN via footer, text identical, at 1440 and at 390. EN text is identical at both viewports.
@@ -51,11 +61,11 @@ Status: **verified with open blockers.** Nothing here is a 9.5 claim.
 ## Open blockers
 1. **Arrow glyphs U+2192 and U+2197 render as empty boxes.** In "2007 → 2019 / Online" and on every external-link arrow (9 places in total: 8 of U+2197, 1 of U+2192). Fontsource latin files lack both. Owner decides: plain text, a subset that includes them, or an arrow drawn in CSS. Not changed.
 2. **CONTENT 9.5:** only two public proofs and the second is the same repo. The candidate PR 6659 in `pnp/sp-dev-fx-webparts` is not added, since the owner has not approved it. If added later it must say: PR open, not merged, no human review yet. No result numbers, client names, testimonials, or founder photo exist.
-3. **"gratis" for the 30-minute call** appears in the ID FAQ ("gratis dan tanpa komitmen") and in the EN FAQ ("free"). It is v9 wording and not approved as fact. Pending owner decision.
+3. **Free call:** resolved. Owner said there is no free call, so the claim is removed (see above). Still open: whether "Tanpa komitmen" / "No commitment" on the hero note and step 1 is acceptable wording.
 4. **Starting-environment row** exists only for migration and SharePoint Server administration. Intranet and Power Platform cards have no sourced start state, so none was invented.
 5. **Link status** for `pos.opzsi.com` and the GitHub and LinkedIn URLs is not verified from this sandbox.
 6. **POS scope list** was confirmed by Muse from the Opzsi POS README, not by opening the live app.
-7. **Owner confirmation wanted:** "harga tetap" (fixed price) and "Diskusi awal 30 menit" promises, and the remark that the repo history of this site is public.
+7. **Owner confirmation wanted:** "harga tetap" / "fixed price" / "angka tetap" (appears in How We Work step 2 and in the FAQ cost answer), unchanged in this round. Also the remark that the repo history of this site is public.
 8. **Not deployed.** No Firebase action, no push, no PR.
 
 ## Estimated scores (mine, not Muse's)
@@ -64,7 +74,7 @@ Status: **verified with open blockers.** Nothing here is a 9.5 claim.
 | ART | 9.0 | Real fonts verified live, rhythm and alignment fixed, screenshots checked. Nine visible empty-box arrows (`font-arrow-*.png`) stop 9.5. |
 | CONTENT | 8.5 | Same two proofs as v9, and one is the repo itself. Unsourced lines were removed, which raises honesty but not proof count. 9.5 needs owner decisions in blockers 2 and 3. |
 | BAHASA | 9.0 | ID and EN complete in all sections, footer and architecture line included, with render and text evidence. Indonesian copy still keeps common loanwords (live, stack, tools, repo, commit, patch, backup, void, training). An Indonesian-speaker pass by Muse is needed before 9.5. |
-| NON AI SLOP | 9.0 | 0 em and en dashes, performative lines removed, comparisons scanned. Remaining risk: promises not yet owner-confirmed (gratis, harga tetap). |
+| NON AI SLOP | 9.2 | 0 em and en dashes, performative lines removed, the unapproved free-call claim removed, comparisons and word scans re-run. Remaining risk: the fixed-price promise is not yet owner-confirmed. |
 | STRUKTUR | 9.2 | Nav order correct, How We Work before Case Studies, one CTA label, all targets measured at 44px or more at five widths in both languages, language buttons 52 x 44. Not 9.5 because the mobile header is two rows (133px) and live link status is not proven. |
 
 All five dimensions are at or above the 8.5 gate on my estimate. None is claimed at 9.5. Muse re-scores independently.
