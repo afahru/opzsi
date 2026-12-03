@@ -26,6 +26,14 @@ Status: **verified, with the open items listed below.** Scores are my estimates.
 - Link: `https://github.com/pnp/sp-dev-fx-webparts/pull/6659`.
 - Checked against GitHub today through the REST API (`evidence/pr-6659-check.txt`): state open, merged false, draft false, 13 commits, 50 files, label "Sample validation: Success", 0 reviews, 0 review comments, comments only from `github-actions[bot]`. The 43/43 tests, the 11 sites, version 1.3.4.0 and SPFx 1.24.1 come from the PR description. The wording says "11 indexed sites loaded" because that is what the description states. "Belum ada review manusia" is true as of this check and will go stale if a reviewer comments. Re-check before deploy.
 
+## Standing owner order: do not touch pos.opzsi.com
+Owner order, in force for all work on this project: `pos.opzsi.com` is a live product and a read-only reference. No edit, no deploy, no change to its code, data, or hosting, and no PR or change request against it. The only permitted uses are a link to it from the company site, and a read-only check that it renders.
+
+Status of this work against the order:
+- No action of any kind has been taken on `pos.opzsi.com`. Its only appearances are as link targets in `bundle/final/index.html` (credential cell, case-study proof row, footer link).
+- The only contact attempted was a read-only HTTP GET from the sandbox for the link-status check (`evidence/link-status.txt`). It did not connect (blocked, curl exit 7), so nothing was read or sent.
+- Every commit on this branch touches only `bundle/` inside the company-site repo. Nothing is pushed, nothing is deployed.
+
 ## Evidence in the bundle
 | Item | File |
 | --- | --- |
