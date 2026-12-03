@@ -74,7 +74,7 @@ Intro call
 Mapping and fixed scope
 We map the starting environment, data volume, and risks. The output is a written scope.
 03
-Proof of concept or implementation
+Proof of concept or build
 Migrations start with a small validated pilot batch. Apps start with a working version your team can try, not slides.
 04
 Training and handover
@@ -89,7 +89,7 @@ A point of sale for retail and F&B that runs without a local server and opens in
 Users
 Aimed at retail and F&B businesses. User numbers are not disclosed.
 Scope
-Cart, per-branch stock, cash, QRIS, GoPay, OVO, and card payments, transaction voids, sales reports, daily backups.
+Cart, per-branch stock, payments (cash, QRIS, GoPay, OVO, card), transaction voids, sales reports, daily backups.
 Stack
 Firebase Firestore · Firebase Hosting
 Proof

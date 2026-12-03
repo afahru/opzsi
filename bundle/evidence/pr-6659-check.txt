@@ -19,3 +19,8 @@ PR body lines used for claims:
 - Live verification in a Microsoft 365 Developer Program tenant: 11 indexed sites loaded, Apps 40 Medium, other 10 sites 10 Low, DemoMigration attestation Confirmed unchanged.
 
 git ls-remote afahru/opzsi HEAD: 6d771b48c87a74761c673baf707057e2253a2957	HEAD
+
+Re-check 2026-12-03T00:57:31Z:
+state: open, merged: false, draft: false, commits: 13, files: 50, review_comments: 0, updated_at: 2026-11-05T07:12:52Z
+reviews submitted: 0
+comment authors: github-actions[bot]
