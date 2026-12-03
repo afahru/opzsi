@@ -10,6 +10,12 @@ Status: **verified, with the open items listed below.** Scores are my estimates.
 3. **Fixed-price promise removed.** FAQ cost answer rewritten (below). Two consequential edits so the page does not contradict itself: step 2 text lost "dengan harga tetap" / "with a fixed price", and the How We Work intro lost "dan berapa biayanya" / "and what it costs". The step name "Pemetaan dan ruang lingkup tetap" / "Mapping and fixed scope" is unchanged, as instructed. "No free call" stays in force.
 4. **"Tanpa komitmen" / "No commitment"** kept in the hero note and in step 1, unchanged.
 
+### Decision recorded after commit ac721d9 (owner and Muse)
+- The two consequential edits stay removed, not restored: "dengan harga tetap" / "with a fixed price" in step 2, and "dan berapa biayanya" / "and what it costs" in the How We Work intro. Reason given: the first is the same fixed-price promise already removed, and the second implies a price is given at that step, which is not confirmed.
+- The step name "Pemetaan dan ruang lingkup tetap" / "Mapping and fixed scope" stays unchanged.
+- Muse checked the PR 6659 description live. Title, version 1.3.4.0, SPFx 1.24.1, 43 of 43 tests, and 11 sites all match the wording on the page. My live read of state open, not merged, 0 reviews is accepted. The re-check on deploy day is still required.
+- Effect on the site: none. `bundle/final/index.html` and all evidence files are unchanged by this decision. Only this record was added.
+
 ### New FAQ cost answer
 - ID: "Tergantung ruang lingkup. Ruang lingkup dikunci dulu di tahap pemetaan awal. Diskusi awal 30 menit dipakai untuk pemetaan awal dan ruang lingkup. Biaya dibahas setelah ruang lingkup jelas."
 - EN: "It depends on scope. Scope is locked first, in the initial mapping stage. The 30-minute intro call is used for initial mapping and scope. Cost is discussed after scope is clear."
@@ -64,7 +70,7 @@ Status: **verified, with the open items listed below.** Scores are my estimates.
 
 ## Open items
 1. Live status of `pos.opzsi.com`, `github.com/afahru/opzsi` and the other external URLs, to be checked outside this sandbox.
-2. Re-check PR 6659 on the day of deploy: the "no human review yet" line and the open and not-merged status must still be true.
+2. Re-check PR 6659 on the day of deploy: the "no human review yet" line and the open and not-merged status must still be true. Title, version, test count and site count were verified live by Muse.
 3. Starting-environment row exists only for migration and SharePoint Server administration. Intranet and Power Platform have no sourced start state.
 4. Still no project result numbers, client names, testimonials or founder photo. None were invented.
 5. Not pushed, not deployed.
