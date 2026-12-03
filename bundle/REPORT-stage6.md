@@ -1,6 +1,6 @@
 # Stage 6 report: Optima Zetta Inovasi, polish of mockup v9
 
-Branch `polish/berkelas-v10`. Deliverable: `bundle/final/index.html` plus `bundle/final/assets/fonts/` (13 woff2). Baseline kept at `bundle/baseline/mockup-opzsi-com.html`. Not pushed, not deployed.
+Branch `polish/berkelas-v10`. Deliverable: `bundle/final/index.html` plus `bundle/final/assets/fonts/` (13 woff2). Baseline kept at `bundle/baseline/mockup-opzsi-com.html`. Pushed at c558041 for review; later commits are local. Not deployed.
 
 Status: **verified, with the open items listed below.** Scores are my estimates. Muse scores independently.
 
@@ -32,7 +32,15 @@ Owner order, in force for all work on this project: `pos.opzsi.com` is a live pr
 Status of this work against the order:
 - No action of any kind has been taken on `pos.opzsi.com`. Its only appearances are as link targets in `bundle/final/index.html` (credential cell, case-study proof row, footer link).
 - The only contact attempted was a read-only HTTP GET from the sandbox for the link-status check (`evidence/link-status.txt`). It did not connect (blocked, curl exit 7), so nothing was read or sent.
-- Every commit on this branch touches only `bundle/` inside the company-site repo. Nothing is pushed, nothing is deployed.
+- Every commit on this branch touches only `bundle/` inside the company-site repo. The branch was pushed at c558041 (company-site repo only) for review; nothing is deployed.
+
+## Muse re-score and three small fixes (this round)
+Muse scored the pushed branch at c558041: ART 9.3, CONTENT 9.0, BAHASA 9.0, NON AI SLOP 9.3, STRUKTUR 9.2. Three small fixes were applied under the owner delegation ("your call, yang penting scoring masuk"). Nothing else changed.
+1. **Distinct label for the PR row (STRUKTUR).** The PR row no longer reuses "Bukti lain" / "More proof". New key `cs_proof3`: ID "Bukti kontribusi", EN "Contribution". I shortened the EN label from "Contribution proof" because that wrapped onto two lines in the 130px label column. All seven case labels are one line (19px) in both languages at 1440, 900, 560, 390 and 360. The dictionary has 93 keys per language, 0 missing, 0 orphan.
+2. **Step titles (ART).** Measured first: at 1440, 900, 560, 390 and 360, in ID and EN, the four step titles already started at the same y and the four body texts started at the same y (the earlier grid already did this). What looked uneven is the line count: steps 2 and 3 take two lines and steps 1 and 4 one, which leaves an empty second line under the short titles. As requested, the title now has an explicit two-line minimum height (`min-height: 2 x 1.35em` when steps are in 2 or 4 columns, removed in the one-column layout). The result is the same positions, no longer dependent on grid support. The empty second line under one-line titles is still visible. Proof: `evidence/screenshots/steps-id-1440.png`, `steps-en-1440.png`, `steps-id-900.png`, and the in-browser check `stepBodyTopsAligned: true` at all ten language and width pairs.
+3. **Language (BAHASA).**
+   - EN hero lead: "We put SharePoint and Microsoft 365 in order for banks..." is now "We organize SharePoint and Microsoft 365 for banks, manufacturers, and government agencies. The goal is an intranet people use every day, not one that looks good in a demo and goes quiet after launch." Same meaning as the ID line, no new fact.
+   - ID "live": "sudah live" is now "sudah tayang" (credential cell), and "produk yang live" is now "produk yang sudah tayang" (case-study title). "Diverifikasi live di tenant developer" became "Diverifikasi langsung di tenant developer", because "tayang" does not fit a verification statement. The word "live" now appears 0 times in the ID dump. EN still says "live" in both places, which is natural English. Tech terms with no natural Indonesian equivalent are unchanged.
 
 ## Evidence in the bundle
 | Item | File |
@@ -42,6 +50,7 @@ Status of this work against the order:
 | Full-page EN via footer, 1440 and 390 | `en-1440-full-via-footer.png`, `en-390-full-via-footer.png` |
 | ID after returning from EN | `id-1440-after-return.png`, `id-390-after-return.png` |
 | Arrow close-ups at 2x, ID and EN | `arrow-2x-*.png` |
+| Step titles and PR row crops (this round) | `steps-id-1440.png`, `steps-en-1440.png`, `steps-id-900.png`, `steps-en-390.png`, `case-pr-row-id-1440.png`, `case-pr-row-en-1440.png`, `case-pr-row-*-390.png`, `case-intro-id-390.png`, `hero-en-1440.png` |
 | Text dumps | `evidence/text-dump-ID.txt`, `evidence/text-dump-EN.txt` |
 | Comparisons and word scans | `evidence/stage5-comparisons.md` |
 | getBoundingClientRect table | `evidence/bbox-table.md` |
@@ -51,7 +60,7 @@ Status of this work against the order:
 
 ## What was verified (final file)
 - Language switching: EN via header equals EN via footer, text identical, at 1440 and 390. ID after returning through the header or footer equals the first ID load, at both. ID and EN text are identical across 1440 and 390. Each run logged the active language after every click.
-- Dictionaries: 92 keys each, 0 missing, 0 orphan. Default HTML equals the ID dictionary.
+- Dictionaries: 93 keys each, 0 missing, 0 orphan. Default HTML equals the ID dictionary.
 - Scans: em dash 0, en dash 0, `OPZSI` in visible text 0, img/svg/picture/video/canvas 0, `url(` only for the 13 fonts, U+2192 and U+2197 in source 0, `gratis` 0, `free`/`no cost`/`tanpa biaya` and equivalents 0, "angka tetap", "harga tetap", "fixed figure", "fixed price" 0, `discovery` and `pilot batch` in ID 0, third-party font or script 0. Locked terms present: "pemetaan awal" 2, "batch uji coba" 2.
 - Geometry (`bbox-table.md`): header 1440 x 79 and 390 x 133. Header CTA 162.97 x 49.92 (ID) and 201.38 x 49.92 (EN) at 1440; 138.86 x 47.44 (ID) and 173.3 x 47.44 (EN) at 390. Four language buttons 52 x 44 in both languages at both viewports. Every link, button and summary is at least 44px high at 1440, 900, 560, 390 and 360 in ID and EN. No horizontal overflow.
 - Fonts painted: H1 and H2 Manrope ExtraBold, body Inter, mono labels JetBrains Mono, both viewports, local files only, 0 third-party requests.
@@ -81,15 +90,15 @@ Status of this work against the order:
 2. Re-check PR 6659 on the day of deploy: the "no human review yet" line and the open and not-merged status must still be true. Title, version, test count and site count were verified live by Muse.
 3. Starting-environment row exists only for migration and SharePoint Server administration. Intranet and Power Platform have no sourced start state.
 4. Still no project result numbers, client names, testimonials or founder photo. None were invented.
-5. Not pushed, not deployed.
+5. The branch was pushed at c558041 for Muse to review. Commits after that are local only until the owner says push. No PR, nothing deployed.
 
 ## Estimated scores (mine, not Muse's)
-| Dimension | Estimate | Reason and evidence |
-| --- | ---: | --- |
-| ART | 9.3 | Real fonts verified live at both viewports. Section rhythm, step and spec alignment fixed. The nine empty-box arrows are gone, replaced by baseline-aligned CSS arrows (`arrow-2x-*.png`, offsets in `font-verification.md`). Not higher: the mobile header is two rows (133px), and the CSS arrows are a drawn stand-in, not the font's own glyph. |
-| CONTENT | 9.0 | Three checkable public items now: live product, public repo, and PR 6659, whose status was read live from GitHub and worded as open, not merged, no human review. Unsourced lines were removed earlier. Not 9.5: no result numbers or client names exist, the PR is not merged, and live status of `pos.opzsi.com` could not be checked from here. |
-| BAHASA | 9.0 | ID and EN complete in every section with render and text evidence at both viewports. Locked terms present. Indonesian copy still keeps common loanwords (live, stack, repo, commit, backup, void, training, tenant, site). An Indonesian-speaker pass by Muse is needed for 9.5. |
-| NON AI SLOP | 9.3 | 0 em and en dashes, free-call claim and fixed-price promise removed, performative lines removed earlier, word scans re-run. Remaining risk: "Kami lebih memilih menolak pekerjaan di luar keahlian" in the FAQ is a principle, not a checkable fact. |
-| STRUKTUR | 9.2 | Nav order correct, How We Work before Case Studies, one CTA label, all targets measured at 44px or more at five widths in both languages, language buttons 52 x 44. Not higher: two-row mobile header and no live status for external links. |
+| Dimension | Muse c558041 | My estimate now | Reason and evidence |
+| --- | ---: | ---: | --- |
+| ART | 9.3 | 9.3 | Step titles and bodies sit on the same lines across the four columns, confirmed by numbers and by screenshots. The empty second line under one-line titles is still visible, the mobile header is still two rows (133px), and the arrows are CSS stand-ins. Little visible change, so no raise. |
+| CONTENT | 9.0 | 9.0 | Unchanged. Three checkable public items; PR not merged; `pos.opzsi.com` status not checkable from here. |
+| BAHASA | 9.0 | 9.2 | The awkward EN hero sentence is plain American English now. "live" is gone from the ID copy (2 x tayang, 1 x langsung). Both languages still complete with render and text evidence. Remaining loanwords (stack, repo, commit, backup, void, training, tenant, site) are common in Indonesian enterprise writing but need a native review for 9.5. |
+| NON AI SLOP | 9.3 | 9.3 | Unchanged. Scans re-run: 0 em dash, 0 en dash, 0 free or fixed-price wording. |
+| STRUKTUR | 9.2 | 9.3 | The duplicate label is fixed, all seven case labels are single-line in both languages, step alignment is measured, 44px targets and 52 x 44 language buttons are measured at five widths in both languages. Not higher: two-row mobile header, no live status for external links. |
 
-All five estimates are above the 8.5 gate. None is claimed at 9.5.
+All five estimates are above the 8.5 gate. None is claimed at 9.5. Muse re-scores independently.

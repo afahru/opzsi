@@ -38,7 +38,7 @@ Microsoft Certified Professional: Muhamad Fahrurrozi, pendiri dan konsultan utam
 2019 / Online
 Migrasi dari SharePoint 2007, 2010, dan 2013 ke Server 2019 atau SharePoint Online, dengan ShareGate dan SPMT
 pos.opzsi.com
-Produk kami sendiri, sudah live. Lihat studi kasus di bawah.
+Produk kami sendiri, sudah tayang. Lihat studi kasus di bawah.
 Layanan
 Migrasi, intranet, Power Platform, dan administrasi SharePoint Server.
 Setiap layanan ditulis dengan lingkup dan stack-nya, supaya Anda tahu apa yang dibeli sebelum bicara harga.
@@ -80,7 +80,7 @@ Migrasi dimulai dari batch uji coba kecil yang divalidasi. Aplikasi dimulai dari
 Training dan serah terima
 Dokumentasi operasional, training admin, dan serah terima penuh. Sistemnya milik Anda dan tidak terkunci pada kami.
 Studi Kasus
-Satu produk yang live dan bisa Anda cek sendiri.
+Satu produk yang sudah tayang dan bisa Anda cek sendiri.
 Hanya ada satu studi kasus di halaman ini: produk kami sendiri. Ada tiga hal yang bisa Anda periksa langsung: produknya, repo publiknya, dan satu pull request terbuka. Angka untuk kasus ini tidak dibuka, jadi tidak kami tulis.
 Optima Zetta Inovasi POS
 Aplikasi kasir cloud yang kami rancang, bangun, dan jalankan sendiri.
@@ -98,9 +98,9 @@ Buka aplikasinya dan coba langsung.
 Bukti lain
 github.com/afahru/opzsi
 Repo publik berisi profil perusahaan, daftar kapabilitas, dan rincian pengalaman migrasi serta administrasi SharePoint: versi asal, target, dan tools yang dipakai. Riwayat commit situs ini juga ada di sana.
-Bukti lain
+Bukti kontribusi
 github.com/pnp/sp-dev-fx-webparts/pull/6659
-Pull request terbuka di pnp/sp-dev-fx-webparts atas nama afahru: Add react-copilot-oversharing-readiness sample. Statusnya masih open, belum merged, dan belum ada review manusia. Label Sample validation: Success, 13 commit, 50 file, unit test 43 dari 43 lulus. Diverifikasi live di tenant developer, 11 site ter-index termuat. Versi 1.3.4.0, SPFx 1.24.1.
+Pull request terbuka di pnp/sp-dev-fx-webparts atas nama afahru: Add react-copilot-oversharing-readiness sample. Statusnya masih open, belum merged, dan belum ada review manusia. Label Sample validation: Success, 13 commit, 50 file, unit test 43 dari 43 lulus. Diverifikasi langsung di tenant developer, 11 site ter-index termuat. Versi 1.3.4.0, SPFx 1.24.1.
 Tentang
 Muhamad Fahrurrozi
 PENDIRI · SHAREPOINT ENGINEER · BOGOR

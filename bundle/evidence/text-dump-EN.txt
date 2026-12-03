@@ -16,7 +16,7 @@ OPTIMA ZETTA INOVASI ·
 BOGOR, INDONESIA
 Engineering systems. Enabling outcomes.
 We partner with organizations to design and build on the Microsoft ecosystem.
-We put SharePoint and Microsoft 365 in order for banks, manufacturers, and government institutions. An intranet people use every day, not one that looks good in a demo and goes quiet after launch.
+We organize SharePoint and Microsoft 365 for banks, manufacturers, and government agencies. The goal is an intranet people use every day, not one that looks good in a demo and goes quiet after launch.
 // Small by design. Deep by expertise.
 Book a 30-Minute Call
 See the Proof
@@ -98,7 +98,7 @@ Open the app and try it directly.
 More proof
 github.com/afahru/opzsi
 A public repository with the company profile, the capability list, and details of SharePoint migration and administration experience: source versions, targets, and tools used. The commit history of this site is there too.
-More proof
+Contribution
 github.com/pnp/sp-dev-fx-webparts/pull/6659
 Open pull request in pnp/sp-dev-fx-webparts by afahru: Add react-copilot-oversharing-readiness sample. It is still open, not merged, and has no human review yet. Label Sample validation: Success, 13 commits, 50 files, unit tests 43 of 43 passed. Verified live in a developer tenant, where 11 indexed sites loaded. Version 1.3.4.0, SPFx 1.24.1.
 About

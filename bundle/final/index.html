@@ -115,7 +115,7 @@ section{padding:80px 0;border-bottom:1px solid var(--line)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);column-gap:28px;row-gap:0}
 .step{border-top:2px solid var(--accent);padding-top:16px;margin-bottom:36px;display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}
 .step .num{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--muted)}
-.step h3{margin:10px 0 8px;font-size:17px;line-height:1.35}
+.step h3{margin:10px 0 8px;font-size:17px;line-height:1.35;min-height:calc(2 * 1.35em)}
 .step p{margin:0;font-size:14.5px;color:var(--ink-2)}
 /* case studies */
 .case{border:1px solid var(--line);background:var(--surface)}
@@ -181,6 +181,7 @@ footer{padding:44px 0 36px}
   .logo strong{font-size:15.5px}
   .lang-switch button{padding:10px 14px;min-width:52px;min-height:44px}
   .steps{grid-template-columns:1fr}
+  .step h3{min-height:0}
   .foot-links{flex-direction:column;align-items:flex-start;gap:0}
   .foot-links .lang-switch{margin-bottom:6px}
   .spec div{grid-template-columns:1fr;gap:2px}
@@ -243,7 +244,7 @@ footer{padding:44px 0 36px}
     <div class="cred-cell"><strong>13 <span data-i18n="cred1u">tahun</span></strong><span data-i18n="cred1">Pengalaman SharePoint di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan</span></div>
     <div class="cred-cell"><strong>MCP 2014</strong><span data-i18n="cred2">Microsoft Certified Professional: Muhamad Fahrurrozi, pendiri dan konsultan utama</span></div>
     <div class="cred-cell"><strong>2007 <span class="ar-r" aria-hidden="true"></span> 2019 / Online</strong><span data-i18n="cred3">Migrasi dari SharePoint 2007, 2010, dan 2013 ke Server 2019 atau SharePoint Online, dengan ShareGate dan SPMT</span></div>
-    <div class="cred-cell"><a href="https://pos.opzsi.com" target="_blank" rel="noopener"><strong>pos.opzsi.com</strong></a><span data-i18n="cred4">Produk kami sendiri, sudah live. Lihat studi kasus di bawah.</span></div>
+    <div class="cred-cell"><a href="https://pos.opzsi.com" target="_blank" rel="noopener"><strong>pos.opzsi.com</strong></a><span data-i18n="cred4">Produk kami sendiri, sudah tayang. Lihat studi kasus di bawah.</span></div>
   </div></div>
 
   <!-- SERVICES -->
@@ -304,7 +305,7 @@ footer{padding:44px 0 36px}
   <section id="studi-kasus"><div class="wrap">
     <div class="sec-head">
       <p class="sec-label" data-i18n="case_label">Studi Kasus</p>
-      <h2 data-i18n="case_title">Satu produk yang live dan bisa Anda cek sendiri.</h2>
+      <h2 data-i18n="case_title">Satu produk yang sudah tayang dan bisa Anda cek sendiri.</h2>
       <p data-i18n="case_desc">Hanya ada satu studi kasus di halaman ini: produk kami sendiri. Ada tiga hal yang bisa Anda periksa langsung: produknya, repo publiknya, dan satu pull request terbuka. Angka untuk kasus ini tidak dibuka, jadi tidak kami tulis.</p>
     </div>
 
@@ -318,7 +319,7 @@ footer{padding:44px 0 36px}
         <div><dt data-i18n="stack_label">Stack</dt><dd>Firebase Firestore · Firebase Hosting</dd></div>
         <div><dt data-i18n="cs_proof">Bukti</dt><dd><a href="https://pos.opzsi.com" target="_blank" rel="noopener"><span class="lk">pos.opzsi.com<span class="ar" aria-hidden="true"></span></span></a><span class="proof-note" data-i18n="case1_proof">Buka aplikasinya dan coba langsung.</span></dd></div>
         <div><dt data-i18n="cs_proof2">Bukti lain</dt><dd><a href="https://github.com/afahru/opzsi" target="_blank" rel="noopener"><span class="lk">github.com/afahru/opzsi<span class="ar" aria-hidden="true"></span></span></a><span class="proof-note" data-i18n="case1_proof2">Repo publik berisi profil perusahaan, daftar kapabilitas, dan rincian pengalaman migrasi serta administrasi SharePoint: versi asal, target, dan tools yang dipakai. Riwayat commit situs ini juga ada di sana.</span></dd></div>
-        <div class="wide"><dt data-i18n="cs_proof2">Bukti lain</dt><dd><a href="https://github.com/pnp/sp-dev-fx-webparts/pull/6659" target="_blank" rel="noopener"><span class="lk">github.com/pnp/sp-dev-fx-webparts/pull/6659<span class="ar" aria-hidden="true"></span></span></a><span class="proof-note" data-i18n="case1_proof3">Pull request terbuka di pnp/sp-dev-fx-webparts atas nama afahru: Add react-copilot-oversharing-readiness sample. Statusnya masih open, belum merged, dan belum ada review manusia. Label Sample validation: Success, 13 commit, 50 file, unit test 43 dari 43 lulus. Diverifikasi live di tenant developer, 11 site ter-index termuat. Versi 1.3.4.0, SPFx 1.24.1.</span></dd></div>
+        <div class="wide"><dt data-i18n="cs_proof3">Bukti kontribusi</dt><dd><a href="https://github.com/pnp/sp-dev-fx-webparts/pull/6659" target="_blank" rel="noopener"><span class="lk">github.com/pnp/sp-dev-fx-webparts/pull/6659<span class="ar" aria-hidden="true"></span></span></a><span class="proof-note" data-i18n="case1_proof3">Pull request terbuka di pnp/sp-dev-fx-webparts atas nama afahru: Add react-copilot-oversharing-readiness sample. Statusnya masih open, belum merged, dan belum ada review manusia. Label Sample validation: Success, 13 commit, 50 file, unit test 43 dari 43 lulus. Diverifikasi langsung di tenant developer, 11 site ter-index termuat. Versi 1.3.4.0, SPFx 1.24.1.</span></dd></div>
       </dl>
     </article>
 
@@ -401,7 +402,7 @@ id:{
  cap1:"Konsultasi Teknologi Enterprise", cap2:"Microsoft 365 dan SharePoint", cap3:"Power Platform", cap4:"Rekayasa Cloud dan Platform", cap5:"Pengembangan Aplikasi", cap6:"Integrasi Sistem", cap7:"Modernisasi Teknologi",
  stack_label:"Stack", founder_role:"PENDIRI · SHAREPOINT ENGINEER · BOGOR", foot_motto:"Kecil dengan sengaja. Mendalam dalam keahlian.",
  hero_cta:"Diskusi 30 Menit", hero_cta2:"Lihat Bukti Kerja", hero_note:"Tanpa komitmen. Kalau kami bukan pihak yang tepat, kami akan bilang terus terang.",
- cred1u:"tahun", cred1:"Pengalaman SharePoint di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan", cred2:"Microsoft Certified Professional: Muhamad Fahrurrozi, pendiri dan konsultan utama", cred3:"Migrasi dari SharePoint 2007, 2010, dan 2013 ke Server 2019 atau SharePoint Online, dengan ShareGate dan SPMT", cred4:"Produk kami sendiri, sudah live. Lihat studi kasus di bawah.",
+ cred1u:"tahun", cred1:"Pengalaman SharePoint di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan", cred2:"Microsoft Certified Professional: Muhamad Fahrurrozi, pendiri dan konsultan utama", cred3:"Migrasi dari SharePoint 2007, 2010, dan 2013 ke Server 2019 atau SharePoint Online, dengan ShareGate dan SPMT", cred4:"Produk kami sendiri, sudah tayang. Lihat studi kasus di bawah.",
  svc_label:"Layanan", svc_title:"Migrasi, intranet, Power Platform, dan administrasi SharePoint Server.", svc_desc:"Setiap layanan ditulis dengan lingkup dan stack-nya, supaya Anda tahu apa yang dibeli sebelum bicara harga.",
  s1t:"Migrasi SharePoint dan Microsoft 365", s1d:"Pindah dari Share Drive dan SharePoint 2007, 2010, atau 2013 ke SharePoint Server 2019 atau SharePoint Online. Mencakup pemetaan struktur serta pengecekan hak akses, metadata, dan konsistensi dokumen setelah migrasi. Bukan sekadar menyalin file.",
  s2t:"Intranet dan Digital Workplace", s2d:"Intranet dan portal departemen di SharePoint Online, dengan struktur yang jelas dan mudah dicari. Mencakup tata kelola, struktur izin, dan kesiapan Copilot: konten dan hak akses dirapikan dulu sebelum fitur AI dinyalakan.",
@@ -413,9 +414,9 @@ id:{
  p2t:"Pemetaan dan ruang lingkup tetap", p2d:"Kami petakan lingkungan awal, volume data, dan risikonya. Hasilnya ruang lingkup tertulis.",
  p3t:"Bukti konsep atau implementasi", p3d:"Migrasi dimulai dari batch uji coba kecil yang divalidasi. Aplikasi dimulai dari versi kerja yang bisa dicoba tim Anda, bukan slide.",
  p4t:"Training dan serah terima", p4d:"Dokumentasi operasional, training admin, dan serah terima penuh. Sistemnya milik Anda dan tidak terkunci pada kami.",
- case_label:"Studi Kasus", case_title:"Satu produk yang live dan bisa Anda cek sendiri.", case_desc:"Hanya ada satu studi kasus di halaman ini: produk kami sendiri. Ada tiga hal yang bisa Anda periksa langsung: produknya, repo publiknya, dan satu pull request terbuka. Angka untuk kasus ini tidak dibuka, jadi tidak kami tulis.",
+ case_label:"Studi Kasus", case_title:"Satu produk yang sudah tayang dan bisa Anda cek sendiri.", case_desc:"Hanya ada satu studi kasus di halaman ini: produk kami sendiri. Ada tiga hal yang bisa Anda periksa langsung: produknya, repo publiknya, dan satu pull request terbuka. Angka untuk kasus ini tidak dibuka, jadi tidak kami tulis.",
  skip:"Lewati ke konten", case1_sub:"Aplikasi kasir cloud yang kami rancang, bangun, dan jalankan sendiri.",
- cs_goal:"Tujuan", cs_users:"Pengguna", cs_scope:"Lingkup", cs_proof:"Bukti", cs_proof2:"Bukti lain", case1_goal:"Kasir untuk retail dan F&B yang berjalan tanpa server lokal dan dibuka lewat browser.", case1_users:"Ditujukan untuk usaha retail dan F&B. Angka pengguna tidak dibuka.", case1_scope:"Keranjang belanja, stok per cabang, pembayaran tunai, QRIS, GoPay, OVO, dan kartu, void transaksi, laporan penjualan, backup harian.", case1_proof:"Buka aplikasinya dan coba langsung.", case1_proof2:"Repo publik berisi profil perusahaan, daftar kapabilitas, dan rincian pengalaman migrasi serta administrasi SharePoint: versi asal, target, dan tools yang dipakai. Riwayat commit situs ini juga ada di sana.", case1_proof3:"Pull request terbuka di pnp/sp-dev-fx-webparts atas nama afahru: Add react-copilot-oversharing-readiness sample. Statusnya masih open, belum merged, dan belum ada review manusia. Label Sample validation: Success, 13 commit, 50 file, unit test 43 dari 43 lulus. Diverifikasi live di tenant developer, 11 site ter-index termuat. Versi 1.3.4.0, SPFx 1.24.1.",
+ cs_goal:"Tujuan", cs_users:"Pengguna", cs_scope:"Lingkup", cs_proof:"Bukti", cs_proof2:"Bukti lain", case1_goal:"Kasir untuk retail dan F&B yang berjalan tanpa server lokal dan dibuka lewat browser.", case1_users:"Ditujukan untuk usaha retail dan F&B. Angka pengguna tidak dibuka.", case1_scope:"Keranjang belanja, stok per cabang, pembayaran tunai, QRIS, GoPay, OVO, dan kartu, void transaksi, laporan penjualan, backup harian.", case1_proof:"Buka aplikasinya dan coba langsung.", case1_proof2:"Repo publik berisi profil perusahaan, daftar kapabilitas, dan rincian pengalaman migrasi serta administrasi SharePoint: versi asal, target, dan tools yang dipakai. Riwayat commit situs ini juga ada di sana.", case1_proof3:"Pull request terbuka di pnp/sp-dev-fx-webparts atas nama afahru: Add react-copilot-oversharing-readiness sample. Statusnya masih open, belum merged, dan belum ada review manusia. Label Sample validation: Success, 13 commit, 50 file, unit test 43 dari 43 lulus. Diverifikasi langsung di tenant developer, 11 site ter-index termuat. Versi 1.3.4.0, SPFx 1.24.1.", cs_proof3:"Bukti kontribusi",
  about_label:"Tentang",
  about_1:"Saya yang Anda ajak diskusi, saya yang membangun, dan saya yang menyerahkan hasilnya.",
  about_2:"Saya bekerja dengan SharePoint dan Microsoft 365 selama 13 tahun, di perbankan, telekomunikasi, manufaktur, pemerintahan, dan firma konsultan. Penugasan terakhir saya di Kuala Lumpur. Saya Microsoft Certified Professional sejak 2014.",
@@ -433,7 +434,7 @@ en:{
  hero_loc:"BOGOR, INDONESIA", nav_services:"Services", nav_cases:"Case Studies", nav_process:"How We Work", nav_about:"About", nav_cta:"Book a 30-Minute Call",
  hero_title:"Engineering systems. Enabling outcomes.",
  hero_sub:"We partner with organizations to design and build on the Microsoft ecosystem.",
- hero_lead:"We put SharePoint and Microsoft 365 in order for banks, manufacturers, and government institutions. An intranet people use every day, not one that looks good in a demo and goes quiet after launch.",
+ hero_lead:"We organize SharePoint and Microsoft 365 for banks, manufacturers, and government agencies. The goal is an intranet people use every day, not one that looks good in a demo and goes quiet after launch.",
  caps_label:"Capabilities",
  hero_motto:"// Small by design. Deep by expertise.",
  cap1:"Enterprise Technology Consulting", cap2:"Microsoft 365 and SharePoint", cap3:"Power Platform", cap4:"Cloud and Platform Engineering", cap5:"Application Development", cap6:"Systems Integration", cap7:"Technology Modernization",
@@ -453,7 +454,7 @@ en:{
  p4t:"Training and handover", p4d:"Operational documentation, admin training, and full handover. The system is yours, not locked to us.",
  case_label:"Case Studies", case_title:"One live product you can check for yourself.", case_desc:"There is only one case study on this page: our own product. Three things are open for you to check: the product itself, its public repository, and one open pull request. Figures for this case are not disclosed, so none are written here.",
  skip:"Skip to content", case1_sub:"A cloud point-of-sale app we designed, built, and run ourselves.",
- cs_goal:"Goal", cs_users:"Users", cs_scope:"Scope", cs_proof:"Proof", cs_proof2:"More proof", case1_goal:"A point of sale for retail and F&B that runs without a local server and opens in a browser.", case1_users:"Aimed at retail and F&B businesses. User numbers are not disclosed.", case1_scope:"Cart, per-branch stock, cash, QRIS, GoPay, OVO, and card payments, transaction voids, sales reports, daily backups.", case1_proof:"Open the app and try it directly.", case1_proof2:"A public repository with the company profile, the capability list, and details of SharePoint migration and administration experience: source versions, targets, and tools used. The commit history of this site is there too.", case1_proof3:"Open pull request in pnp/sp-dev-fx-webparts by afahru: Add react-copilot-oversharing-readiness sample. It is still open, not merged, and has no human review yet. Label Sample validation: Success, 13 commits, 50 files, unit tests 43 of 43 passed. Verified live in a developer tenant, where 11 indexed sites loaded. Version 1.3.4.0, SPFx 1.24.1.",
+ cs_goal:"Goal", cs_users:"Users", cs_scope:"Scope", cs_proof:"Proof", cs_proof2:"More proof", case1_goal:"A point of sale for retail and F&B that runs without a local server and opens in a browser.", case1_users:"Aimed at retail and F&B businesses. User numbers are not disclosed.", case1_scope:"Cart, per-branch stock, cash, QRIS, GoPay, OVO, and card payments, transaction voids, sales reports, daily backups.", case1_proof:"Open the app and try it directly.", case1_proof2:"A public repository with the company profile, the capability list, and details of SharePoint migration and administration experience: source versions, targets, and tools used. The commit history of this site is there too.", case1_proof3:"Open pull request in pnp/sp-dev-fx-webparts by afahru: Add react-copilot-oversharing-readiness sample. It is still open, not merged, and has no human review yet. Label Sample validation: Success, 13 commits, 50 files, unit tests 43 of 43 passed. Verified live in a developer tenant, where 11 indexed sites loaded. Version 1.3.4.0, SPFx 1.24.1.", cs_proof3:"Contribution",
  about_label:"About",
  about_1:"I am the person you talk to, the one who builds it, and the one who hands it over.",
  about_2:"I have worked with SharePoint and Microsoft 365 for 13 years, across banking, telecommunications, manufacturing, government, and consulting firms. My most recent assignment was in Kuala Lumpur. I have been a Microsoft Certified Professional since 2014.",
